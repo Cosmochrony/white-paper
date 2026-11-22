@@ -12,13 +12,17 @@
   the projection enters a saturation regime.
   In such regimes, distinct underlying configurations
   become structurally indistinguishable at the level of $O$.
-  This loss of distinguishability induces an objective structural entropy
-  associated with the projection:
+  For a measure $\mu$ on the underlying configurations, this loss of distinguishability is
+  measured by the projection entropy of Appendix~\ref{subsec:non-injectivity-not-ad-hoc},
   \begin{equation}
-    S_{\Pi} = -\sum_{o \in O}
-    \mu(\Pi^{-1}(o)) \log \mu(\Pi^{-1}(o)),
+    S_{\Pi}(\mu) = \sum_{o \in O}
+    \mu(\Pi^{-1}(o))\, H(\mu_o),
   \end{equation}
-  which reflects non-injectivity rather than epistemic uncertainty.
+  the mean entropy of the conditional distributions $\mu_o$ on the fibres $\Pi^{-1}(o)$.
+  For a non-degenerate $\mu$ it is positive exactly when $\Pi$ is non-injective, so it reflects
+  non-injectivity rather than epistemic uncertainty.
+  It is not the entropy $-\sum_{o} \mu(\Pi^{-1}(o)) \log \mu(\Pi^{-1}(o))$ of the image measure,
+  which, for a non-degenerate $\mu$, does not vanish for an injective non-constant projection.
 
   The relationship between the fluctuation amplitude and the admissible projective flux
   defines a hierarchy of five regimes, ranging from the irreducible projective floor

@@ -11,8 +11,8 @@
   by $\Pi$ --- meaning that $\mathcal{O}$ carries no independent microstate-resolving
   structure beyond what $\Pi$ provides --- and suppose that $\mathcal{O}$ is not
   structurally isomorphic to $\Omega$.
-  Then $\Pi$ is necessarily non-injective and the associated projection entropy
-  satisfies $S_\Pi > 0$.
+  Then $\Pi$ is necessarily non-injective and the associated projection entropy, defined below,
+  satisfies $S_\Pi(\mu) > 0$ for every non-degenerate measure $\mu$.
   The proof is elementary: if $\Pi$ were injective, it would be a structural isomorphism
   $\mathcal{O} \cong \Omega$, contradicting the assumption of genuine emergence.
   A fully injective emergent description is therefore a contradiction in terms ---
@@ -22,17 +22,26 @@
 
   \begin{enumerate}
     \item \textbf{Descriptive redundancy.}
-    The multiplicity of pre-images $\Pi^{-1}(o)$ for a given $o \in \mathcal{O}$
-    defines a structural projection entropy
+    The multiplicity of pre-images $\Pi^{-1}(o)$ for a given $o \in \mathcal{O}$ is measured,
+    for a probability measure $\mu$ on a finite or countable $\Omega$, by the projection entropy
     \begin{equation}
-      S_\Pi \;\equiv\; -\sum_{o \in \mathcal{O}} \nu(o)\,\log\nu(o),
+      S_\Pi(\mu) \;\equiv\; \sum_{o \in \mathcal{O}} \nu(o)\, H(\mu_o)
+      \;=\; H(\mu) - H(\nu),
       \qquad \nu(o) = \mu\!\left(\Pi^{-1}(o)\right),
     \end{equation}
-    which is strictly positive whenever $\Pi$ is non-injective and measures an
-    objective structural property of $\Pi$, not epistemic ignorance about the
+    where $\mu_o$ is the conditional distribution of $\mu$ on the fibre $\Pi^{-1}(o)$ and the difference
+    form holds when $H(\mu)$ and $H(\nu)$ are finite.
+    It is the information about $\Omega$ that the passage to $\mathcal{O}$ erases.
+    It must be distinguished from the entropy $H(\nu) = -\sum_{o} \nu(o) \log \nu(o)$ of the image measure,
+    which measures the diversity of the effective description and carries no equivalence with
+    non-injectivity: a constant $\Pi$ on two or more points is non-injective with $H(\nu) = 0$, and, for a
+    non-degenerate $\mu$, an injective non-constant $\Pi$ has $H(\nu) > 0$.
+    Non-injectivity itself is a property of $\Pi$ alone and does not depend on any measure.
+    For a non-degenerate $\mu$ (full support), $S_\Pi(\mu) > 0$ holds exactly when $\Pi$ is non-injective;
+    $S_\Pi$ then measures an objective structural property of $\Pi$, not epistemic ignorance about the
     underlying configuration.
-    In any genuinely emergent framework, descriptive redundancy, non-injectivity
-    of $\Pi$, and $S_\Pi > 0$ are co-extensive~\cite{Beau2026l}.
+    Under the hypotheses above, descriptive redundancy, non-injectivity of $\Pi$, and $S_\Pi > 0$ on
+    non-degenerate measures are co-extensive~\cite{Beau2026l}.
 
     \item \textbf{Emergent gauge structure.}
     If $\Pi$ were injective and compatible with relational locality, parallel
@@ -47,15 +56,16 @@
     re-identification symmetry and, in the principal specialization, makes the structure group
     trivial (Theorem~\ref{thm:injective-trivial-holonomy} and Corollary~\ref{cor:no-gauge}).
     Any non-trivial fiber-induced gauge structure therefore requires $\Pi$ to be non-injective,
-    and hence $S_\Pi > 0$.
+    and hence $S_\Pi(\mu) > 0$ for every non-degenerate $\mu$.
 
     \item \textbf{Projective Bell-violation.}
     Non-injectivity implies that the joint outcome distribution of spatially separated
     measurements cannot be factorized into independent local contributions, because
     the underlying configurations are not individually assigned to localized observable
     outcomes.
-    Bell-type correlations arise as the minimal observable signature of $S_\Pi >
-    0$~\cite{Beau2026b}.
+    Bell-type correlations arise as the minimal observable signature of this
+    non-injectivity~\cite{Beau2026b}; that analysis uses the image-measure entropy $H(\nu)$,
+    not the projection entropy $S_\Pi$.
   \end{enumerate}
 
   In the Cosmochrony framework, the intermediate geometric hypothesis required to
@@ -69,7 +79,7 @@
   O-series companion papers~\cite{Beau2026a18,Beau2026a19}.
 
   In summary, non-injectivity is the unique structural condition that simultaneously
-  accounts for descriptive redundancy ($S_\Pi > 0$), emergent fiber gauge structure
+  accounts for descriptive redundancy ($S_\Pi > 0$ on non-degenerate measures), emergent fiber gauge structure
   (non-trivial vertical re-identification), finite transport capacity (bounded effective flux), and
   projective Bell-violation (loss of probabilistic factorization).
   It is a theorem, not an assumption.

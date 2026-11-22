@@ -316,6 +316,11 @@ or potential extensions.
 
 ## Current version
 
+Version 3.24 corrects the definition of the projection entropy in Appendix B.23 and Section 13: $S_\Pi$ is the
+entropy erased by the projection, the mean fibre entropy $\sum_o \nu(o)\,H(\mu_o)$, which equals $H(\mu) - H(\Pi_*\mu)$ when both entropies are finite, and is distinguished from the
+entropy $H(\nu)$ of the image measure, which carries no equivalence with non-injectivity. Strict positivity of
+$S_\Pi$, and its co-extensivity with non-injectivity, are stated on non-degenerate measures.
+
 Version 3.23 states the oscillatory, dispersion and effective-amplitude hypotheses of the modal envelope.
 The rate bound selects neither occupations, neutral generators, a temporal successor, nor a Lorentzian signature;
 the latter requires the additional second-order finite-cone hypothesis [H-hyp].
