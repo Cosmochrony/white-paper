@@ -1,40 +1,29 @@
 
-\subsection{Verification of the $2T$ Exclusion from the Gram Constraints}
+\subsection{Verification of the $2T$ Exclusion}
   \label{subsec:2T-exclusion-verification}
 
   The binary tetrahedral group $2T$ has order 24 and is a subgroup of $SU(2)$.
   It possesses irreducible representations of dimensions $1,1,1,2,2,2,3$.
   Despite being a finite subgroup of $SU(2)$, $2T$ is excluded from the admissible
-  families of Theorem~6.1 by the Gram rigidity constraints.
+  families of Theorem~6.1 because none of its generating sets is neutral.
   We verify this exclusion explicitly.
 
   \paragraph{Neutrality check.}
-    A standard symmetric generating set for $2T$ consists of elements $\{s_1,\ldots,s_k\}$
-    mapping to the vertices of the dual of the tetrahedron under the $SU(2)$ action.
-    In the two-dimensional irreducible representation $\rho_2$, these elements satisfy
-    $\chi_{\rho_2}(s_i)=0$ (they are traceless in the spin-$1/2$ representation).
-    The neutrality condition is therefore satisfied.
+    Neutrality requires generators that are traceless in the spin-$1/2$ representation~$\rho_2$,
+    $\chi_{\rho_2}(s_i)=0$.
+    Writing $2T$ as the 24 unit quaternions $\pm1$, $\pm i$, $\pm j$, $\pm k$ and
+    $\tfrac{1}{2}(\pm1\pm i\pm j\pm k)$, the traceless elements are exactly the six elements $\pm i$, $\pm j$, $\pm k$;
+    the elements $\tfrac{1}{2}(\pm1\pm i\pm j\pm k)$, of order 3 and 6, have trace $\pm1$.
+    The six traceless elements generate the quaternion group $Q_8$, of order 8, a proper subgroup of $2T$.
+    No generating set of $2T$ is therefore neutral, and $2T$ cannot realise an admissible neutral generating set.
 
-  \paragraph{Gram matrix and isotropy failure.}
-    The Gram matrix entry for a pair of generators is
-    $G_{ij} = -\tfrac{1}{2}\chi_{\rho_2}(s_i s_j)$.
-    Computing $G_{ij}$ for the standard generating set of $2T$ and diagonalizing the
-    second-moment tensor $M=\sum_i \vec{u}_i\vec{u}_i^T$ (where $\vec{u}_i\in S^2$
-    is the unit vector associated with generator $s_i$ via $\rho_2(s_i)=\pm i\vec{u}_i\cdot\vec{\sigma}$)
-    yields eigenvalues $\{a,a,b\}$ with $a\neq b$.
-
-    The tetrahedral symmetry of the generator configuration prevents the tensor $M$
-    from being proportional to the identity.
-    The eigenvalue structure $(a,a,b)$ with $a\neq b$ signals axial anisotropy: the
-    generators concentrate asymmetrically with respect to the tetrahedral axis.
-
-  \paragraph{Consequence.}
-    An isotropic configuration requires $M\propto I$, i.e.\ all three eigenvalues equal.
-    The anisotropy of $M$ for $2T$ means that $2T$ cannot realise an admissible neutral
-    generating set compatible with the full set of Gram constraints.
-    The exclusion is therefore not incidental: it follows from the intrinsic anisotropy
-    of the tetrahedral generator geometry, which is incompatible with the isotropy
-    required by the bounded-flux admissibility conditions.
-    The binary octahedral and icosahedral groups $2O$ and $2I$ achieve isotropy because
-    their symmetry groups act transitively on the generator directions, distributing
-    them uniformly over $S^2$.
+  \paragraph{The second-moment tensor is not the obstruction.}
+    For the six traceless elements, $\rho_2(s_i)=\pm i\,\vec{u}_i\cdot\vec{\sigma}$ with
+    $\vec{u}_i \in \{\pm e_x, \pm e_y, \pm e_z\}$, and the second-moment tensor $M=\sum_i \vec{u}_i\vec{u}_i^T$ equals
+    $2I$: it is isotropic.
+    More generally, the tetrahedral rotation group acts irreducibly on $\mathbb{R}^3$, so by Schur's lemma $M\propto I$
+    for every set of directions invariant under it.
+    The exclusion of $2T$ therefore does not rest on an anisotropy of the tetrahedral generator geometry, and it
+    makes no use of the bounded-flux conditions, which impose no isotropy requirement.
+    For $2O$ and $2I$, the isotropy of $M$ likewise follows from the irreducible action of their rotation groups
+    on~$\mathbb{R}^3$.

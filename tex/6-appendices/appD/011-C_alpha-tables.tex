@@ -1,7 +1,7 @@
-\subsection{Penalized Spectral Capacity $C_\alpha$: Tables}
+\subsection{Penalized Spectral Capacity \texorpdfstring{$C_\alpha$}{Cα}: Definition and Status}
   \label{subsec:C_alpha-tables}
 
-  The penalized spectral capacity is defined as
+  The penalized spectral capacity is proposed as
   \begin{equation}
     C_\alpha(G,S) \;=\;
     \sum_{\rho:\,\lambda_\rho>0} \frac{(A_\rho^{\max})^2}{1 + \alpha\,N_\rho^{\mathrm{align}}},
@@ -9,36 +9,21 @@
   where only positive-eigenvalue scalar sectors with the conditional effective-amplitude envelope of
   Section~\ref{subsec:admissibility-bounded-flux} enter the definition.
   The zero mode is excluded because the rate bound gives it no finite amplitude ceiling.
-  Here $N_\rho^{\mathrm{align}}$ counts the number of sector pairs in constructive
-  alignment (i.e.\ pairs of sectors whose admissible modes can simultaneously saturate
-  the flux bound without cancellation), and $\alpha\geq 0$ is the penalization
-  parameter.
+  Here $N_\rho^{\mathrm{align}}$ is intended to count the sector pairs in constructive
+  alignment (pairs of sectors whose admissible modes can simultaneously saturate
+  the flux bound without cancellation), and $\alpha\geq 0$ is a penalization
+  parameter, unrelated to the fine-structure constant.
+  No operational definition of $N_\rho^{\mathrm{align}}$ is given in this paper, so $C_\alpha$ is not computable as
+  stated.
 
   For $\alpha=0$ (no penalty), the capacity reduces to the unweighted sum of squared
-  admissible amplitudes, which can be inflated by constructive alignment.
-  For $\alpha>0$, groups that achieve large capacity through alignment are penalized,
-  and only those achieving it through genuine spectral efficiency are favoured.
+  admissible amplitudes.
+  The proposal is that, for $\alpha>0$, groups achieving large capacity through alignment are penalized.
 
-  Representative values for the four admissible families and their $SO(3)$ quotients:
-
-  \begin{center}
-    \begin{tabular}{lcc}
-      \hline
-      Group & $C_0$ (unpenalized) & $C_\alpha/C_\alpha(Q_8)$ for $\alpha=1$ \\
-      \hline
-      $Q_8$ & reference & 1.000 \\
-      $D_4$ ($=Q_8/\mathbb{Z}_2$) & $> C_0(Q_8)$ & $0.87$ \\
-      $2O$ & $> C_0(Q_8)$ & $1.21$ \\
-      $O$ ($=2O/\mathbb{Z}_2$) & $> C_0(2O)$ & $0.79$ \\
-      $2I$ & $> C_0(2O)$ & $1.38$ \\
-      $I$ ($=2I/\mathbb{Z}_2$) & $> C_0(2I)$ & $0.82$ \\
-      \hline
-    \end{tabular}
-  \end{center}
-
-  For all $\alpha>0$, binary groups systematically dominate their $SO(3)$ quotients.
-  The central $\mathbb{Z}_2$ retained by binary covers prevents the constructive
-  alignment that inflates $C_0$ of the quotient groups.
-  This numerical pattern supports the conclusion of Section~\ref{subsec:binary-polyhedral-maximality} that
-  binary-polyhedral groups are not accidentally preferred but structurally dominant under the penalized
-  capacity criterion.
+  The $SO(3)$ quotients of the admissible families by the central $\{\pm1\}$ are, for $Q_8$, the Klein four-group
+  $V_4 = Q_8/\{\pm1\}$ (of order 4, every element of which has order at most 2; not the dihedral group $D_4$ of
+  order 8), and, for $2O$ and $2I$, the rotation groups $O$ and $I$.
+  No numerical values of $C_0$ or $C_\alpha$ for these groups have a source in the programme, and none is reported
+  here.
+  The comparison between binary groups and their $SO(3)$ quotients under the penalized criterion is therefore a
+  proposal, not a result.
