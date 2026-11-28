@@ -320,8 +320,8 @@ Section 3.4 and the source form of Appendices A.4 and A.7 are withdrawn as they 
 Poisson relation and the A.4/A.7 source form have two sides differing by one power of length, Appendix A.16 supplies
 neither the source nor the ordering-rate term, and the dimensional normalization relating $\chi_{\mathrm{eff}}$ to $\Phi/c^2$ is
 stated as an open problem. The linear Poisson-type relation for $\Phi$ is stated as a postulate matched to Newtonian gravity, the Hessian
-metric as a missing construction, and the acceleration proxy $a_\star \sim \kappa\, b_\chi/\ell$ as not dimensionally consistent while the
-dimension of $b_\chi$ is not fixed. Section 7.4 names the closure $g_{rr} = N^{-2}$ on which its spatial coefficients and the
+metric as a missing construction, and the acceleration proxy $a_\star \sim \kappa\, b_\chi/\ell$ as not dimensionally consistent under either
+reading of $b_\chi$ used in the paper (a speed or a rate). Section 7.4 names the closure $g_{rr} = N^{-2}$ on which its spatial coefficients and the
 light-deflection factor depend. In Section 8.6 the source-free Einstein equations, with a cosmological term, follow at leading local order from the spectral entropy functional
 only under the matched coefficients of the gravity paper and for a Riemannian metric; the Lorentzian continuation is
 open, and $A(r) = B(r)^{-1}$, whose coefficient form refers to areal coordinates, is a closure equivalent, given the asymptotic normalization, to $R^t{}_t = R^r{}_r$. The functional form $\alpha =
