@@ -331,6 +331,9 @@ injectivity criterion as a derived condition and the horizon conclusions; the bo
 stated. The equivalence of Section 2, the renormalisation-group reading of Section 13.6, the quantum-part
 summary and the abstract are restated under the hypotheses of the emergence theorem; the forced complex Hilbert
 space, the Born–Infeld cutoff making renormalisation unnecessary, and the derivation of S = A/4 are withdrawn.
+The stasis exclusion of Sections 5.6 and 9.1 is restated as a reading; the Bell-compression sentence and figure of
+Section 9.5 are marked schematic; Section 13.11 no longer has the cutoff replace renormalisation; Section 7.5 notes
+that the horizon-as-loss-of-injectivity reading of Section 7.8 is likewise not established there.
 
 Version 3.24 corrects the definition of the projection entropy in Appendix B.23 and Section 13: $S_\Pi$ is the
 entropy erased by the projection, the mean fibre entropy $\sum_o \nu(o)\,H(\mu_o)$, which equals $H(\mu) - H(\Pi_*\mu)$ when both entropies are finite, and is distinguished from the
