@@ -1,12 +1,14 @@
 \subsection{Domain of validity of the effective geometric description}
   \label{sec:injectivity-domain}
 
-  The recovery of the Schwarzschild exterior geometry establishes that, in the
-  presence of a localized isotropic obstruction, bounded relational flux conservation
-  selects a nonlinear stationary metric configuration.
-  This metric provides an effective geometric description of the projected dynamics,
-  from which standard gravitational phenomena, including perihelion precession,
-  follow without additional assumptions.
+  Section~\ref{subsec:recovery-of-the-schwarzschild-metric} matches the weak-field expansion of the Schwarzschild
+  exterior under the ansatz $g_{rr} = N^{-2}$.
+  That ansatz is the closure $f_t f_r = 1$ of a static spherically symmetric line element, which the bounded-capacity
+  analysis identifies as an external dynamical input, not a consequence of flux conservation: with the weak-field
+  identification alone, the Schwarzschild form holds only to leading order in $r_s/r$, and the exact exterior
+  geometry is Schwarzschild only under that closure and an exact temporal identification~\cite{Beau2026c}.
+  Bounded relational flux conservation therefore does not by itself select a nonlinear stationary metric.
+  Perihelion precession, which needs the metric beyond leading order, is not derived here.
 
   It is therefore essential to characterize the domain of validity of this effective
   geometric description.
@@ -19,11 +21,11 @@
     observables, and the relational dynamics admits a geometric description in terms of
     a smooth metric $g_{\mu\nu}$.
 
-    This condition can be expressed by comparing the projective resolution scale
-    $\ell_\chi$ to the local curvature scale of the effective geometry.
-    In the infrared regime, the geometric description remains valid when curvature
-    invariants are small in projective units.
-    A covariant injectivity condition may therefore be written schematically as
+    A schematic criterion compares the projective resolution scale $\ell_\chi$ to the local curvature scale of
+    the effective geometry.
+    It is a proposal: no source relates the local injectivity of~$\Pi$ to curvature invariants in projective units,
+    in either direction, so the criterion below is a missing construction, not a derived injectivity condition.
+    It reads
     \begin{equation}
       \mathcal{I}(x)\,\ell_\chi^2 \ll 1,
       \label{eq:injectivity-invariant}
@@ -34,8 +36,8 @@
 
   \subsubsection*{Application to the Schwarzschild exterior}
 
-    For a static spherically symmetric exterior geometry, the Ricci scalar vanishes,
-    and the relevant curvature scale is provided by the Kretschner invariant
+    For a vacuum Schwarzschild exterior, assumed here under the conditions stated above, the Ricci scalar
+    vanishes, and a curvature scale is provided by the Kretschmann invariant
     \begin{equation}
       \mathcal{K}(r)
       \equiv
@@ -46,17 +48,15 @@
     \end{equation}
     with $r_s = 2G_{\mathrm{eff}}M/c^2$.
 
-    The injectivity condition~\eqref{eq:injectivity-invariant} therefore becomes
+    The schematic criterion~\eqref{eq:injectivity-invariant} then becomes
     \begin{equation}
       \mathcal{K}(r)\,\ell_\chi^2 \ll 1.
       \label{eq:injectivity-kretsch}
     \end{equation}
 
-    When this bound is satisfied, the projection remains locally injective and the
-    effective metric description is valid.
-    Conversely, when $\mathcal{K}(r)\,\ell_\chi^2 \sim 1$, distinct underlying
-    configurations become observationally indistinguishable, and the geometric
-    description breaks down.
+    That the projection remains locally injective when this bound holds, and that distinct underlying
+    configurations become indistinguishable when $\mathcal{K}(r)\,\ell_\chi^2 \sim 1$, are not established; they
+    would follow only if the criterion were derived.
 
   \subsubsection*{Characteristic scale of injectivity breakdown}
 
@@ -69,15 +69,11 @@
       \label{eq:rNI}
     \end{equation}
 
-    For $r \gg r_{\mathrm{NI}}$, the effective metric description is valid.
-    As $r \to r_{\mathrm{NI}}$, the projective resolution limit is reached, and
-    geometric observables cease to provide a complete description of the relational
-    state.
-
-    Importantly, $r_{\mathrm{NI}}$ does not in general coincide with the Schwarzschild
-    radius $r_s$.
-    The breakdown of geometric observability is therefore controlled by projective
-    resolution rather than by the existence of a causal horizon.
+    This is a formal scale of the schematic criterion.
+    Whether geometric observables cease to describe the relational state near $r_{\mathrm{NI}}$, and how the
+    breakdown of geometric observability relates to a causal horizon, are open: neither a resolution-controlled
+    breakdown independent of the horizon nor an identification of the horizon with a loss of injectivity is
+    established.
 
   \subsubsection*{Hierarchy of regimes and observational consequences}
 
@@ -90,47 +86,33 @@
       \label{eq:rNI-rs}
     \end{equation}
 
-    For any microscopic value of $\ell_\chi$, one has $\ell_\chi \ll r_s$ for
-    astrophysical objects, implying
-    \begin{equation}
-      r_{\mathrm{NI}} \ll r_s.
-    \end{equation}
-
-    The breakdown of local injectivity therefore occurs deep inside the Schwarzschild
-    radius, well beyond the domain accessible to external observers.
-    All currently tested gravitational phenomena, including orbital dynamics,
-    light deflection, and black hole imaging, lie in the regime
-    \begin{equation}
-      \mathcal{K}\,\ell_\chi^2 \ll 1,
-    \end{equation}
-    where the effective metric description is exact.
-
-    This provides a structural explanation for the empirical success of general
-    relativity in weak and moderately strong gravitational fields, without requiring
-    fine tuning or additional corrections at observable scales.
+    The value of $\ell_\chi$ is not fixed in this paper.
+    If $\ell_\chi \ll r_s$ for astrophysical objects, then $r_{\mathrm{NI}} \ll r_s$, and the formal scale lies
+    inside the Schwarzschild radius, where the exterior metric used to define it does not apply.
+    No conclusion on where local injectivity breaks down is drawn from this, and the exterior metric used in
+    tested gravitational phenomena is not shown to be exact: it holds to the order and under the conditions
+    stated at the beginning of this section.
 
   \subsubsection*{Relation to higher-order dynamical corrections}
 
     The breakdown of local injectivity concerns the validity of the effective geometric
     description itself.
     This should be distinguished from the higher-order corrections to the dynamics of
-    excitations discussed in Appendix~B.13, which arise within the injective regime and
-    do not modify the exterior metric.
+    excitations proposed in Appendix~\ref{subsec:nonlinear-projective-correction}; whether they modify the
+    exterior metric is not analysed.
 
-    Deviations from standard relativistic predictions are therefore expected only in
-    regimes where the projection ceases to be locally injective or where strong-field
-    saturation effects become relevant.
+    Where deviations from standard relativistic predictions are expected is therefore not settled here.
 
   \subsubsection*{Physical interpretation of the non-injective regime}
 
     The breakdown of local injectivity signals a transition in the nature of observable
     quantities.
-    In the injective regime, each observable configuration corresponds to a unique
-    underlying relational state, and the dynamics admits a geometric description in
+    In a regime where $\Pi$ is assumed locally injective, each observable configuration corresponds locally to a
+    unique underlying relational state, and the dynamics admits a geometric description in
     terms of a smooth metric and well-defined trajectories.
 
-    When the condition $\mathcal{K}\,\ell_\chi^2 \ll 1$ is violated, this correspondence
-    fails.
+    Where local injectivity fails, this correspondence fails; whether that happens when the schematic condition
+    $\mathcal{K}\,\ell_\chi^2 \ll 1$ is violated is not established.
     Multiple distinct configurations of the relational substrate become indistinguishable
     under the projection $\Pi$, and the notion of a pointwise geometric state loses
     operational meaning.

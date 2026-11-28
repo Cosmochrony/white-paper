@@ -39,8 +39,11 @@
     For general fiber bundles where the fiber is not identified with the structure group,
     non-injectivity is the weaker condition $|\Pi^{-1}(y)| > 1$.
     The structure group may still be non-trivial even when fibers are discrete.
-    The arguments below apply to the principal bundle case, which is the relevant one
-    for Cosmochrony (Section~\ref{sec:geometry-pi}, $\Pi \cong S^3$ with $G_\Pi \supseteq \mathrm{SU}(2) \times \mathrm{U}(1)$).
+    The arguments below apply to the principal bundle case.
+    In the Cosmochrony setting the fibre is modelled on $S^3$ (Section~\ref{sec:geometry-pi}), a proposal that is
+    not derived; a principal structure on it requires a supplied free and transitive action, whose group is then
+    isomorphic to $\mathrm{SU}(2)$, whereas $\mathrm{U}(2) = (\mathrm{SU}(2) \times \mathrm{U}(1))/\mathbb{Z}_2$
+    acts on $S^3$ transitively but not freely~\cite{Beau2026l}.
 
   \subsubsection*{Holonomy as the obstruction to horizontal re-identification}
     \label{subsec:stepA-holonomy}
@@ -189,9 +192,9 @@
       For general fiber bundles where the fiber is not identified with the structure group,
       non-injectivity is the weaker condition $|\Pi^{-1}(y)| > 1$.
       The structure group may still be non-trivial even when fibers are discrete.
-      The arguments below apply to the principal bundle case, which is the relevant one
-      for Cosmochrony (Section~\ref{sec:geometry-pi}, $\Pi \cong S^3$ with
-      $G_\Pi \supseteq \mathrm{SU}(2) \times \mathrm{U}(1)$).
+      The arguments below apply to the principal bundle case; for the fibre $S^3$ of the Cosmochrony setting
+      (Section~\ref{sec:geometry-pi}) a principal structure is supplied, not derived, and its group would be
+      isomorphic to $\mathrm{SU}(2)$~\cite{Beau2026l}.
       If $\Pi$ is injective, then:
       \begin{enumerate}[label=(\alph*)]
   \item \label{thm-a}
@@ -374,13 +377,13 @@
     \label{subsec:stepA-minimal}
 
     As a consistency check and to connect to Section~\ref{sec:geometry-pi},
-    we consider the minimal non-trivial case $G_\Pi = \mathrm{U}(1)$.
+    we consider the minimal non-trivial connected case $G_\Pi = \mathrm{U}(1)$.
     A principal $\mathrm{U}(1)$-bundle over $\mathcal{M}$ with connection $\omega$ has:
     \begin{align}
       \mathrm{Hol}(\omega, x_0) &\subseteq \mathrm{U}(1), \\
       \Omega &= d\omega \in \Omega^2(\mathcal{M}, i\mathbb{R}),
     \end{align}
-    where $\Omega$ is interpreted as the electromagnetic field strength in the Cosmochrony setting (Section~A.11).
+    where $\Omega$ is interpreted as the electromagnetic field strength in the Cosmochrony setting (Appendix~\ref{app:emergent-electrodynamics}).
     The first Chern class $c_1 \in H^2(\mathcal{M}, \mathbb{Z})$ of this bundle over $\mathcal{M}$, whose image in
     real cohomology is represented by $i\Omega/2\pi$, is non-trivial if and only if the bundle is topologically
     non-trivial.
@@ -399,8 +402,9 @@
     over $\mathcal{M}$ non-trivial, nor does it derive the electromagnetic $\mathrm{U}(1)$ gauge symmetry, which
     Section~\ref{sec:gauges-transmittance} reads from the fiber as structural input.
 
-    In the injective limit, where the fiber degenerates to a point, the bundle trivializes and the $\mathrm{U}(1)$ gauge
-    structure disappears, consistent with Eq.~\eqref{eq:injective-chain}.
+    If $\Pi$ is injective, the fiber is a point and there is no $\mathrm{U}(1)$ gauge structure, consistent with
+    Eq.~\eqref{eq:injective-chain}; no limiting process connecting a principal $\mathrm{U}(1)$-bundle to that case is
+    constructed here.
 
   \subsubsection*{Summary of Step A}
     \label{subsec:stepA-summary}
@@ -423,8 +427,9 @@
         & \raggedright $\mathrm{U}(1)$ gauge field, electromagnetic curvature
         \tabularnewline
         \raggedright Three-sphere ($S^3$, Cosmochrony setting)
-        & \raggedright $G_\Pi \supseteq \mathrm{SU}(2) \times \mathrm{U}(1)$
-        & \raggedright Gauge structure; base-curvature term only under~\ref{K1}--\ref{K3}
+        & \raggedright Supplied; $\mathrm{SU}(2)$ if principal~\cite{Beau2026l}
+        & \raggedright Gauge structure only with a supplied group and connection; base-curvature term only
+        under~\ref{K1}--\ref{K3}
         (Prop.~\ref{prop:fiber-base-curvature})
         \tabularnewline
         \hline

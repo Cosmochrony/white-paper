@@ -32,13 +32,12 @@ sequence $U_{t+1} = \Pi \circ \sigma(U_t)$, not to $\chi$ itself.
 
 ### Non-injectivity is a structural necessity
 
-Any framework that genuinely distinguishes an infra-physical level from
-an observable level must admit a non-injective projection $\Pi$.
-This is not an assumption but a theorem: a surjective projection that is
-both informationally faithful (injective) and genuinely emergent cannot
-exist.
-One of the two conditions must be abandoned; genuine emergence requires
-non-injectivity.
+Under explicit hypotheses (a surjective projection whose observables are entirely defined by it, onto a level
+not isomorphic to the substrate), the projection $\Pi$ must be non-injective.
+This is a conditional theorem, not an assumption: a surjective projection that is both informationally
+faithful (injective) and genuinely emergent in that sense cannot exist, so genuine emergence requires
+non-injectivity. The converse is not claimed, and non-injectivity alone neither implies nor bounds a violation
+of Bell inequalities.
 
 ### Observables are projected quantities
 
@@ -53,12 +52,12 @@ imposing intrinsic limits on reconstruction and factorization.
 ### Quantum structure is an emergent representation
 
 The Hilbert space framework is not a fundamental ontology.
-It is the minimal representational closure compatible with non-injective
+It is read as a representational closure compatible with non-injective
 projection: the effective description must represent, without access to
 $\chi$, the coexistence of projectively admissible contributions from
 the same fiber.
-This forces an additive, phase-sensitive, norm-preserving
-structure — a complex Hilbert space.
+This motivates, without forcing it, an additive, phase-sensitive, norm-preserving
+structure — a complex Hilbert space; the complex carriers are supplied and Hilbert structure is open.
 In the regime where the Born–Infeld bound keeps fluctuations subcritical
 and the background remains quasi-stable, a unique effective dynamics of
 Schrödinger type follows as a proved result.
@@ -184,8 +183,8 @@ Within Cosmochrony:
 Quantum behavior is not postulated as fundamental.
 Instead:
 
-- the Hilbert space is the minimal representational closure of a
-  non-injective projection (structurally motivated, not yet a fully
+- the Hilbert space is a representational closure of a
+  non-injective projection (structurally motivated, not a
   derived theorem)
 - quantization arises only at the effective level
 - quantum superposition is the observable trace of fiber multiplicity:
@@ -194,8 +193,8 @@ Instead:
   occupation of distinct ontic states
 - quantum correlations emerge from shared underlying $\chi$
   configurations and non-factorizable projection
-- violations of Bell inequalities follow from non-injective projection,
-  without invoking superluminal influence or dynamical nonlocality
+- violations of Bell inequalities are read without invoking superluminal influence or dynamical nonlocality;
+  they do not follow from non-injective projection alone, which neither implies nor bounds them (BellNoGo)
 - the wavefunction is an effective descriptor, not an ontological object
 - chirality and CP asymmetry arise as structural consequences of
   non-injective projection
@@ -263,7 +262,8 @@ The white paper is supported by a series of companion papers:
 |-----|-------|
 | BornInfeld | Bounded relational capacity and its conditional continuum dynamics |
 | Gravity | Emergent spacetime geometry from bounded relational relaxation |
-| Bell | Non-injective projection and Bell inequality violations |
+| Bell | Bell factorisation and non-injective effective descriptions (its sufficiency claim is false; see BellNoGo) |
+| BellNoGo | Non-injective observable maps do not explain Bell violations |
 | Spectral | Spectral admissibility and spinorial structure |
 | TopologicalInvariants | Topological invariants of the projection fiber |
 | ENI | Non-Injectivity as a Structural Necessity of Genuine Emergence |
@@ -315,6 +315,22 @@ Please open an issue to discuss conceptual points, technical details,
 or potential extensions.
 
 ## Current version
+
+Version 3.25 aligns the remaining conceptual claims with their sources (lot C08). The commutator argument for a
+non-trivial kernel is withdrawn: the foundational paper obtains the fibre from axiom A2 for non-injective steps,
+and the initial transition, the non-emptiness of the first admissible set, the exclusion of stasis and the
+necessity of vacuum fluctuations are stated as not established. In Appendix B.23 only descriptive redundancy is
+co-extensive with non-injectivity; gauge structure requires it without being implied by it; the Bell implication
+is withdrawn, citing the redundant-extension no-go theorem and its Bell-local countermodel; the uniqueness
+summary, the non-existent Hurwitz route and the principal SU(2)×U(1) bundle on S³ are withdrawn (the S³ fibre is
+proposed, not derived, and a principal structure on it would have group SU(2)). Appendix B.25 no longer requires a
+non-Abelian fibre for holonomy, and Theorem 6.1 states its SU(2)-valued representation hypothesis. Section 5.4
+places its toy constraints on the Hopf base and states the holonomy as a missing construction. Section 7.5
+withdraws the derivation of the Schwarzschild exterior and of perihelion precession from flux conservation, the
+injectivity criterion as a derived condition and the horizon conclusions; the bounded-capacity conditions are
+stated. The equivalence of Section 2, the renormalisation-group reading of Section 13.6, the quantum-part
+summary and the abstract are restated under the hypotheses of the emergence theorem; the forced complex Hilbert
+space, the Born–Infeld cutoff making renormalisation unnecessary, and the derivation of S = A/4 are withdrawn.
 
 Version 3.24 corrects the definition of the projection entropy in Appendix B.23 and Section 13: $S_\Pi$ is the
 entropy erased by the projection, the mean fibre entropy $\sum_o \nu(o)\,H(\mu_o)$, which equals $H(\mu) - H(\Pi_*\mu)$ when both entropies are finite, and is distinguished from the
