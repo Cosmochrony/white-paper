@@ -151,49 +151,56 @@
     The signature argument above operates at the level of special relativity:
     under [H-hyp] and a supplied three-dimensional spatial continuum, it identifies Lorentzian signature
     for the homogeneous effective geometry.
-    It does not, however, explain why the space--time budget remains exact and
-    self-consistent in the presence of matter and curvature, i.e.\ why dilating the
-    temporal metric coefficient at one point is compensated by a corresponding
-    contraction of the spatial coefficients so that~$ds^2 = g_{\mu\nu}dx^\mu dx^\nu$
-    remains a well-defined invariant throughout a curved spacetime.
+    It does not, however, say which curved metric occurs in the presence of matter, nor how the temporal and spatial
+    metric coefficients are then related.
+    The invariance of~$ds^2 = g_{\mu\nu}dx^\mu dx^\nu$ under changes of coordinates holds for every metric tensor;
+    it is kinematic, and no field equation is needed to secure it.
 
-    This stronger rigidity is enforced at a second level, through the spectral entropy
+    A candidate second level is the spectral entropy
     functional
     \begin{equation}
       S_\Pi[g] \;=\; \tfrac{1}{2}\log\det' A_g,
     \end{equation}
-    where~$A_g = -\nabla_g^2$ is the Laplace-type operator on the effective geometry
+    where~$A_g = -\nabla_g^2$ is the Laplace-type operator on a supplied Riemannian metric
     (~\cite[Sec.~2, Sec.~4]{Beau2026h}).
-    The renormalised metric variation of~$S_\Pi[g]$ generates, as its dominant infrared
-    term, the Einstein tensor:
+    Once its finite renormalized coefficients are supplied by a matching condition, the renormalised metric variation
+    of~$S_\Pi[g]$ decomposes as
     \begin{equation}
       \frac{\delta S_\Pi^{\mathrm{ren}}}{\delta g^{\mu\nu}}
       \;=\; c_{\mathrm{EH}}\,G_{\mu\nu}
       + c_\Lambda\,g_{\mu\nu}
-      + \text{(higher-derivative and non-local terms)}.
+      + \text{(higher-derivative and non-local terms)},
     \end{equation}
-    The stationarity condition~$\delta S_\Pi[g]/\delta g^{\mu\nu} = 0$, imposed as the
-    equilibrium requirement of the projection, therefore yields the Einstein field
-    equations as the constraint that the effective metric must satisfy at each step of
-    the cascade~\cite{Beau2026h, Beau2026i}.
-    It is precisely these equations that lock the relationship between the temporal and
-    spatial components of~$g_{\mu\nu}$ at every spacetime point: they prevent the metric
-    from being deformed in a way that would violate the invariance of~$ds^2$.
-    The~$A(r) = B(r)^{-1}$ identity of the Schwarzschild solution, which is the most
-    explicit expression of this space--time budget compensation, is an additional dynamical closure, not a
+    and the Einstein term dominates locally when the matched coefficient $c_{\mathrm{EH}}$ is non-zero and a
+    power-counting condition on the renormalized coefficient ratio holds~\cite{Beau2026h}.
+    The finite value and sign of $c_{\mathrm{EH}}$, and the observed Newton constant, are not predicted by this
+    determinant alone.
+    Under these conditions, the stationarity condition~$\delta S_\Pi[g]/\delta g^{\mu\nu} = 0$, if imposed, yields
+    the Einstein equations at leading local order, for a Riemannian metric.
+    A Lorentzian counterpart of~$S_\Pi$ is not available: it would require an in-in construction on a closed time
+    path, which is open~\cite{Beau2026i}.
+    The continuation of this conditional statement to the Lorentzian effective metric, and the reading of
+    stationarity as an equilibrium requirement of the projection at each step of the cascade, are therefore not
+    established.
+    In a static spherically symmetric line element written in areal coordinates,
+    $ds^2 = -A(r)\,c^2dt^2 + B(r)\,dr^2 + r^2d\Omega^2$, the relation $A(r) = B(r)^{-1}$ satisfied by the
+    Schwarzschild solution is an additional dynamical closure, not a
     consequence of flux conservation alone: metrics that violate it satisfy every constraint used in the
     bounded-capacity derivation of the exterior profile, and within the programme it is supplied, conditionally on
     independently matched coefficients, by the spectral stationarity route of the companion gravity papers, as that
     analysis states~\cite{Beau2026c}.
-    The compensation it expresses is therefore conditional on that closure.
+    Given the asymptotic normalization, it is equivalent to the vacuum statement $R^{t}{}_{t} = R^{r}{}_{r}$
+    \cite{Beau2026c}; it relates two coefficients in a chosen coordinate system and is not an invariant statement.
+    Reading it as a compensation of the space--time budget is an interpretation of that closure, which remains
+    conditional on it.
 
     The logical chain is therefore the following.
     Under [H-hyp], the continuum and well-posedness hypotheses, and a separately supplied spatial
     dimension, the effective sector has Lorentzian signature (special relativity level).
-    The spectral entropy functional~$S_\Pi[g]$, whose extremisation encodes the
-    equilibrium of the cascade projection, then dynamically locks the metric coefficients through the Einstein
-    equations; the exact compensation of the space--time budget, in the form $A(r) = B(r)^{-1}$, holds only under the
-    additional closure stated above~(general relativity level).
+    Under the matching conditions above and for a Riemannian metric, stationarity of the spectral entropy
+    functional~$S_\Pi[g]$ yields the Einstein equations at leading local order; their Lorentzian continuation is
+    open, and the relation $A(r) = B(r)^{-1}$ holds only under the additional closure stated above~(general
+    relativity level).
     The two levels have different additional inputs; neither their identification nor their coupling
     is supplied by the discrete rate bound alone.
 
@@ -226,12 +233,11 @@
       assumptions, with spatial dimension and propagation-speed normalisation supplied separately.
       It is not a consequence of the capacity bound alone.
       \item \emph{Metric rigidity (general relativity level).}
-      The spectral entropy functional~$S_\Pi[g]$, whose extremisation encodes the
-      equilibrium of the cascade projection, generates the Einstein equations as its
-      dominant infrared condition.
-      These equations dynamically lock the relationship between spatial and temporal
-      metric coefficients at every point; the exact compensation of the space--time budget, in the form
-      $A(r) = B(r)^{-1}$, holds only under the additional closure stated above.
+      Under matched renormalized coefficients and for a supplied Riemannian metric, stationarity of the spectral
+      entropy functional~$S_\Pi[g]$ yields the Einstein equations at leading local order.
+      Their Lorentzian continuation, and the reading of stationarity as the equilibrium of the cascade projection,
+      are open; the relation $A(r) = B(r)^{-1}$, read as the compensation of the space--time budget, holds only
+      under the additional closure stated above.
     \end{enumerate}
     \noindent
     Item~4 concerns the signature of a hypothesised effective operator; item~5 concerns its gravitational
