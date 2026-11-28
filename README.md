@@ -330,7 +330,7 @@ agreement and finiteness, and the hyperfine claim are withdrawn; one interpretiv
 appendices, the two coarse-graining radii of Appendix E are distinguished, the $2T$ exclusion is restated (its
 elements traceless in the spin-1/2 sector generate only $Q_8$), $Q_8/\{\pm1\}$ is the Klein group $V_4$, and the paper's own form and unsourced table of the
 penalized capacity $C_\alpha$ are replaced by the definition of the spectral-capacity paper, whose dominance results are
-stated only for the comparisons it proves at the valences 6, 12 and 24. No result, proof or prediction is added.
+stated only for the two comparisons confirmed at the valences 12 and 24 ($2O$ over $S_4$, $2I$ over $A_5$). No result, proof or prediction is added.
 
 Version 3.25 aligns the remaining conceptual claims with their sources (lot C08). The commutator argument for a
 non-trivial kernel is withdrawn: the foundational paper obtains the fibre from axiom A2 for non-injective steps,
