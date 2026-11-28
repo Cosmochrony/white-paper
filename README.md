@@ -77,7 +77,7 @@ the Einstein–Hilbert term from the coherence functional.
 It identifies the missing operator, spectral functional, and their relation
 to the coherence functional; the curvature coefficient remains undetermined.
 
-### Dynamics are derived, not postulated
+### The effective gradient density is derived up to normalization
 
 The square-root, Born–Infeld-like form of the static gradient density is obtained from the discrete admissibility
 constraint, up to normalization (Appendix A.16).
@@ -316,18 +316,19 @@ or potential extensions.
 
 Version 3.26 corrects the dimensional and dynamical residuals of the white paper (lot C09). The nonlinear
 Born–Infeld-type Poisson relation of Section 3.2, the source and ordering-rate terms of the effective Lagrangian of
-Section 3.4 and the source form of Appendices A.4 and A.7 are withdrawn as they stand: with $\chi_{\mathrm{eff}}$ a length, their two
-sides differ by one power of length, and the dimensional normalization relating $\chi_{\mathrm{eff}}$ to $\Phi/c^2$ is stated as an open
-problem. The linear Poisson-type relation for $\Phi$ is stated as a postulate matched to Newtonian gravity, the Hessian
+Section 3.4 and the source form of Appendices A.4 and A.7 are withdrawn as they stand: with $\chi_{\mathrm{eff}}$ a length, the
+Poisson relation and the A.4/A.7 source form have two sides differing by one power of length, Appendix A.16 supplies
+neither the source nor the ordering-rate term, and the dimensional normalization relating $\chi_{\mathrm{eff}}$ to $\Phi/c^2$ is
+stated as an open problem. The linear Poisson-type relation for $\Phi$ is stated as a postulate matched to Newtonian gravity, the Hessian
 metric as a missing construction, and the acceleration proxy $a_\star \sim \kappa\, b_\chi/\ell$ as not dimensionally consistent while the
 dimension of $b_\chi$ is not fixed. Section 7.4 names the closure $g_{rr} = N^{-2}$ on which its spatial coefficients and the
-light-deflection factor depend. In Section 8.6 the Einstein equations follow at leading local order from the spectral entropy functional
+light-deflection factor depend. In Section 8.6 the source-free Einstein equations, with a cosmological term, follow at leading local order from the spectral entropy functional
 only under the matched coefficients of the gravity paper and for a Riemannian metric; the Lorentzian continuation is
-open, and $A(r) = B(r)^{-1}$ is a closure in areal coordinates, equivalent, given the asymptotic normalization, to $R^t{}_t = R^r{}_r$. The functional form $\alpha =
+open, and $A(r) = B(r)^{-1}$, whose coefficient form refers to areal coordinates, is a closure equivalent, given the asymptotic normalization, to $R^t{}_t = R^r{}_r$. The functional form $\alpha =
 \mathcal{F}(\ldots/K_0)$ is withdrawn, since a dimensionless $\alpha$ cannot depend on $K_0$ alone. The Lamb-shift estimate, its claimed
 agreement and finiteness, and the hyperfine claim are withdrawn; one interpretive sentence remains. In the
 appendices, the two coarse-graining radii of Appendix E are distinguished, the $2T$ exclusion is restated (its
-traceless elements generate only $Q_8$), $Q_8/\{\pm1\}$ is the Klein group $V_4$, and the unsourced $C_\alpha$ table and its dominance
+elements traceless in the spin-1/2 sector generate only $Q_8$), $Q_8/\{\pm1\}$ is the Klein group $V_4$, and the unsourced $C_\alpha$ table and its dominance
 conclusion are withdrawn. No result, proof or prediction is added.
 
 Version 3.25 aligns the remaining conceptual claims with their sources (lot C08). The commutator argument for a
