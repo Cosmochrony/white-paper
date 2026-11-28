@@ -1,29 +1,36 @@
 \subsection{Penalized Spectral Capacity \texorpdfstring{$C_\alpha$}{Cα}: Definition and Status}
   \label{subsec:C_alpha-tables}
 
-  The penalized spectral capacity is proposed as
+  The penalized spectral capacity is defined in the companion paper~\cite{Beau2026a2}.
+  In the notation of Appendix~\ref{subsec:admissibility-envelope-by-sector}, with $\lambda_\rho$ the Laplacian
+  eigenvalue of the sector~$\rho$ for the generating set~$S$, it reads
   \begin{equation}
     C_\alpha(G,S) \;=\;
-    \sum_{\rho:\,\lambda_\rho>0} \frac{(A_\rho^{\max})^2}{1 + \alpha\,N_\rho^{\mathrm{align}}},
+    \sum_{\rho:\,\lambda_\rho>0} \frac{(\dim\rho)^2}{\sqrt{\lambda_\rho}}\,
+    e^{-\alpha\max(|S|-\lambda_\rho,\,0)},
+    \qquad \alpha \geq 0 .
   \end{equation}
-  where only positive-eigenvalue scalar sectors with the conditional effective-amplitude envelope of
-  Section~\ref{subsec:admissibility-bounded-flux} enter the definition.
-  The zero mode is excluded because the rate bound gives it no finite amplitude ceiling.
-  Here $N_\rho^{\mathrm{align}}$ is intended to count the sector pairs in constructive
-  alignment (pairs of sectors whose admissible modes can simultaneously saturate
-  the flux bound without cancellation), and $\alpha\geq 0$ is a penalization
-  parameter, unrelated to the fine-structure constant.
-  No operational definition of $N_\rho^{\mathrm{align}}$ is given in this paper, so $C_\alpha$ is not computable as
-  stated.
+  Sectors with constructive alignment, $|S|-\lambda_\rho>0$, are penalized, while neutral and negatively aligned
+  sectors contribute at full weight; $\alpha$ is a penalization parameter, unrelated to the fine-structure constant.
+  The functional carries the Peter--Weyl weight $(\dim\rho)^2$, unlike the aggregate~$C$ of
+  Section~\ref{subsec:spectral-capacity}.
+  No other form of the penalized capacity, and no table of values, is used in this paper.
 
-  For $\alpha=0$ (no penalty), the capacity reduces to the unweighted sum of squared
-  admissible amplitudes.
-  The proposal is that, for $\alpha>0$, groups achieving large capacity through alignment are penalized.
+  For the canonical generating sets at the valences $d \in \{6, 12, 24\}$, that paper proves the following
+  comparisons of the unnormalized capacity, for all $\alpha \geq 0$~\cite{Beau2026a2}:
+  at $d = 6$, $C_\alpha(Q_8) \geq C_\alpha(G,S)$ for every competitor $(G,S)$ at valence~6, with equality only for
+  $Q_8$ with its canonical generating set;
+  at $d = 12$, $C_\alpha(2O) > C_\alpha(S_4)$;
+  at $d = 24$, $C_\alpha(2I) > C_\alpha(A_5)$.
+  Here $S_4$ and $A_5$ are the rotation groups $O = 2O/\{\pm1\}$ and $I = 2I/\{\pm1\}$.
+  The source notes that a normalized variant $C_\alpha/(|G|\sqrt{d})$ behaves differently in the $d = 24$
+  comparison.
+  These comparisons are the extent of the result used here.
+  They do not establish a maximality of $2I$ among all finite groups, nor the status of binary polyhedral groups as
+  attractors (Section~\ref{subsec:binary-polyhedral-maximality}).
+  A further proposition of~\cite{Beau2026a2} on the maximality of $2I$ among subgroups of $SU(2)$ with neutral
+  generating sets is not used, since its scope is not settled here.
 
-  The $SO(3)$ quotients of the admissible families by the central $\{\pm1\}$ are, for $Q_8$, the Klein four-group
-  $V_4 = Q_8/\{\pm1\}$ (of order 4, every element of which has order at most 2; not the dihedral group $D_4$ of
-  order 8), and, for $2O$ and $2I$, the rotation groups $O$ and $I$.
-  No numerical values of $C_0$ or $C_\alpha$ for these groups have a source in the programme, and none is reported
-  here.
-  The comparison between binary groups and their $SO(3)$ quotients under the penalized criterion is therefore a
-  proposal, not a result.
+  The quotient of $Q_8$ by its centre $\{\pm1\}$ is the Klein four-group $V_4$, of order 4, every element of which
+  has order at most 2; it is not the dihedral group $D_4$ of order 8, which appears in~\cite{Beau2026a2} as a
+  valence-6 competitor rather than as a quotient.
