@@ -2,6 +2,8 @@
 \label{app:chi-eff-derivation}
 
 A two-level construction avoids circularity.
+It uses two radii of different dimensions: $\ell_0$, a number of graph steps compared with $d^{C}$, and $r_W$, in the
+units of $d^{W}$ (Appendix~\ref{app:relational-distance-minimal-path}).
 First, define $\bar{\chi}$ using only the combinatorial distance:
 \begin{equation}
   N_i = \left\{ j \,\middle|\,
@@ -24,15 +26,15 @@ Then define the weighted distance from $\bar{\chi}$:
 Finally, $\chi_{\mathrm{eff}}$ is obtained by coarse-graining over
 weighted neighborhoods:
 \begin{equation}
-  V_{\ell_0}(i)
+  V_{r_W}(i)
   = \left\{ j \,\middle|\,
-    d_{ij}^{W} \le \ell_0 \right\},
+    d_{ij}^{W} \le r_W \right\},
   \label{eq:weighted_neighborhood}
 \end{equation}
 \begin{equation}
   \chi_{\mathrm{eff}}(i)
-  = \frac{1}{|V_{\ell_0}(i)|}
-    \sum_{j\in V_{\ell_0}(i)} \chi_j.
+  = \frac{1}{|V_{r_W}(i)|}
+    \sum_{j\in V_{r_W}(i)} \chi_j.
   \label{eq:chi_eff_definition}
 \end{equation}
 The dependency chain is explicitly non-circular:
