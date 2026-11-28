@@ -334,7 +334,9 @@ space, the Born–Infeld cutoff making renormalisation unnecessary, and the deri
 The stasis exclusion of Sections 5.6, 9.1, 10.5, 13.11 and Appendix F and the inaccessibility of absolute zero in
 Section 13.13 are restated as readings; the Bell-compression sentence and figure of Section 9.5 are marked schematic, and Section 9.9
 proposes rather than establishes the origin of non-factorizable correlations; Section 13.11 no longer has the cutoff replace renormalisation; Section 7.5 notes
-that the horizon-as-loss-of-injectivity reading of Section 7.8 is likewise not established there.
+that the horizon-as-loss-of-injectivity reading of Section 7.8 is likewise not established there. Section 8.6 states the identity
+$A(r) = B(r)^{-1}$ of the Schwarzschild solution as an additional dynamical closure, not a consequence of flux
+conservation alone, and conditions the exact space–time compensation on it.
 
 Version 3.24 corrects the definition of the projection entropy in Appendix B.23 and Section 13: $S_\Pi$ is the
 entropy erased by the projection, the mean fibre entropy $\sum_o \nu(o)\,H(\mu_o)$, which equals $H(\mu) - H(\Pi_*\mu)$ when both entropies are finite, and is distinguished from the
