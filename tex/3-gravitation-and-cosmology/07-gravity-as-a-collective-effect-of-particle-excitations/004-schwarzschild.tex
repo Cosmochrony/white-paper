@@ -1,4 +1,4 @@
-\subsection{Recovery of the Schwarzschild Metric}
+\subsection{Weak-Field Matching to the Schwarzschild Exterior}
   \label{subsec:recovery-of-the-schwarzschild-metric}
 
   For a static, approximately spherically symmetric distribution of
@@ -12,6 +12,8 @@
       \frac{D^\chi_{\mathrm{loc}}(r)}{D^\chi_0},
       \qquad 0 < N(r)\le 1 ,
     \end{equation}
+    where $D^\chi_{\mathrm{loc}}$ denotes the local ordering rate $\mathcal{D}_{\mathrm{loc}}\chi_{\mathrm{eff}}$ and
+    $D^\chi_0 = \mathcal{D}_0 = c$ its unconstrained value (Section~\ref{subsec:hamiltonian-derivation}),
     with the weak-field identification
     \begin{equation}
       \frac{D^\chi_{\mathrm{loc}}}{D^\chi_0}
@@ -22,7 +24,8 @@
     \end{equation}
 
   \paragraph{Poisson-like equation and exterior solution.}
-    In the weak-structure regime:
+    In the weak-structure regime, the postulated Poisson-type relation of
+    Section~\ref{subsec:microscopic-origin-of-the-coupling-tensor-and-the-poisson-equation} reads
     \begin{equation}
       \nabla^2 \Phi \;\simeq\; 4\pi G_{\mathrm{eff}}\,\rho ,
       \label{eq:poisson_phi}
@@ -34,12 +37,15 @@
     \end{equation}
 
   \paragraph{Metric components from \texorpdfstring{$\Phi$}{Φ}.}
-    The static spherically symmetric ansatz reads
+    The line element is taken in the form
     \begin{equation}
       ds^2 = -N(r)^2 c^2 dt^2 + N(r)^{-2} dr^2
       + r^2 d\Omega^2.
       \label{eq:metric_from_N}
     \end{equation}
+    The weak-field identification fixes only the temporal coefficient.
+    The choice $g_{rr} = N^{-2}$ is the closure $f_t f_r = 1$ discussed in Section~\ref{sec:injectivity-domain}, an
+    additional input rather than a consequence of that identification; the spatial coefficients below hold under it.
     In the weak-field limit:
     \begin{align}
       g_{tt} &\simeq
@@ -91,9 +97,9 @@
       1 + \frac{\Phi(r_{\mathrm{emit}})
       -\Phi(r_{\mathrm{obs}})}{c^2}.
     \end{equation}
-    Light deflection yields the standard angle
+    Under the same closure, light deflection yields the standard angle
     \begin{equation}
-      \alpha \;\simeq\;
+      \Delta\varphi \;\simeq\;
       \frac{4G_{\mathrm{eff}}M}{b c^2},
     \end{equation}
-    with $b$ the impact parameter.
+    with $b$ the impact parameter; half of the factor~$4$ comes from $g_{rr}$ and therefore depends on the closure.

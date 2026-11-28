@@ -16,6 +16,8 @@
   variation functional encoding the resistance of projectively stable
   configurations to further ordering advancement (e.g., solitonic or
   bound configurations).
+  By Eq.~\eqref{eq:effective_hamiltonian_constraint}, $\mathcal{V}_{\chi_{\mathrm{eff}}}$ carries the dimension of
+  $c$; its form is not specified here.
 
   Restricting to the monotonic ordering branch yields
   \begin{equation}
@@ -35,26 +37,31 @@
     gravitational time dilation.
     No independent gravitational field is postulated.
 
-    In weak-structure regimes, the spatial distribution of ordering slowdown
-    admits the simplified relation
-    \begin{equation}
-      \nabla \cdot \left(
-                     \frac{\nabla \chi_{\mathrm{eff}}}
-                     {\sqrt{1 - |\nabla \chi_{\mathrm{eff}}|^2 / c^2}}
-      \right)
-      \simeq \frac{4 \pi G_{\mathrm{eff}}}{c^2} \rho ,
-      \label{eq:effective_poisson_relation}
-    \end{equation}
-    where $\rho$ denotes the effective density of projectively stable
-    configurations and $G_{\mathrm{eff}}$ is an emergent coupling parameter.
-    In the Newtonian limit, this yields an effective Poisson equation for a
-    potential defined operationally by
+    The local slowdown is summarized by the operational potential
     \begin{equation}
       \Phi \equiv c^2 \ln \!\left(
-                              \frac{\mathcal{D}_{\mathrm{loc}} \chi_{\mathrm{eff}}}{c}
-      \right) .
+                              \frac{\mathcal{D}_{\mathrm{loc}} \chi_{\mathrm{eff}}}{\mathcal{D}_0}
+      \right) ,
       \label{eq:effective_gravitational_potential}
     \end{equation}
+    where $\mathcal{D}_0 = c$ is the rate of Eq.~\eqref{eq:chi_dynamics} in the unconstrained case
+    $\mathcal{V}_{\chi_{\mathrm{eff}}} = 0$; the same reference rate is written $\mathcal{D}_0$ in
+    Section~\ref{subsec:microscopic-origin-of-the-coupling-tensor-and-the-poisson-equation} and
+    $D^\chi_0$ in Section~\ref{subsec:recovery-of-the-schwarzschild-metric}.
     This potential is a compact summary of how projectively stable configurations
     locally constrain the effective ordering rate, modulating physical clocks
     and rulers.
+    In weak-structure regimes, $\Phi$ is taken to obey the linear Poisson-type relation of
+    Section~\ref{subsec:microscopic-origin-of-the-coupling-tensor-and-the-poisson-equation}.
+    That relation is postulated and matched to Newtonian gravity; it is not derived from
+    Eq.~\eqref{eq:chi_dynamics}, since no relation between the spatial profile of $\chi_{\mathrm{eff}}$ and the local
+    rate $\mathcal{D}_{\mathrm{loc}}\chi_{\mathrm{eff}}$ is constructed in this paper.
+
+    No nonlinear relation of Born--Infeld type between $\chi_{\mathrm{eff}}$ and the source density is available as it
+    stands.
+    With $\chi_{\mathrm{eff}}$ a length (Appendix~\ref{subsec:fundamental-quantities}), the divergence
+    $\nabla\cdot\bigl(\nabla\chi_{\mathrm{eff}}/\sqrt{1-|\nabla\chi_{\mathrm{eff}}|^2/c^2}\bigr)$ has the dimension
+    of an inverse length, whereas $4\pi G_{\mathrm{eff}}\rho/c^2$, with $G_{\mathrm{eff}}$ and $\rho$ as in the
+    Poisson-type relation, has the dimension of an inverse length squared.
+    The dimensional normalization that would relate $\chi_{\mathrm{eff}}$ to $\Phi/c^2$ is not supplied; it is an open
+    problem.

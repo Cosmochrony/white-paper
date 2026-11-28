@@ -5,40 +5,29 @@
   projective ordering constraints may be summarized in a compact variational
   form.
   Motivated by Born--Infeld-type non-linear
-  actions~\cite{BornInfeld1934,DeserGibbons1998}, we consider the effective
-  Lagrangian density
+  actions~\cite{BornInfeld1934,DeserGibbons1998}, the static spatial part is the density
   \begin{equation}
     \mathcal{L}_{\mathrm{eff}}
     = -c^2 \sqrt{1
-    - \frac{|\nabla \chi_{\mathrm{eff}}|^2}{c^2}}
-    + \mathcal{D}_{\mathrm{loc}}\chi_{\mathrm{eff}}
-    - \frac{4\pi G_{\mathrm{eff}}}{c^2}\,\rho\,\chi_{\mathrm{eff}} ,
+    - \frac{|\nabla \chi_{\mathrm{eff}}|^2}{c^2}} ,
     \label{eq:leff_equation}
   \end{equation}
-  where $\mathcal{D}_{\mathrm{loc}}\chi_{\mathrm{eff}}$ is the effective
-  local ordering rate
-  (Section~\ref{subsec:parameter-independent-relaxation})
-  and $\rho$ the effective density of projectively stable configurations.
-
-  The linear dependence on
-  $\mathcal{D}_{\mathrm{loc}}\chi_{\mathrm{eff}}$ enforces monotonicity
-  without additional propagating degrees of freedom.
+  obtained in Appendix~\ref{sec:born-lagrangian_derivation} from the discrete constraint, with the bound identified
+  with~$c$ by the normalization $K_0a^2 = 1$ in units with $c = 1$, and up to an overall normalization not fixed
+  there.
   The square-root structure acts as a non-linear regulator ensuring that
   effective spatial variations remain bounded by~$c$.
-  The Euler--Lagrange equation reproduces the non-linear elliptic relation
-  \begin{equation}
-    \nabla \cdot
-    \left(
-      \frac{\nabla \chi_{\mathrm{eff}}}
-      {\sqrt{1 - |\nabla \chi_{\mathrm{eff}}|^2 / c^2}}
-    \right)
-    = \frac{4\pi G_{\mathrm{eff}}}{c^2}\,\rho ,
-    \label{eq:nonlinear_poisson}
-  \end{equation}
-  coinciding with the effective relation obtained in
-  Section~\ref{subsec:microscopic-origin-of-the-coupling-tensor-and-the-poisson-equation}.
 
-  This Born--Infeld-like action is an \emph{auxiliary variational
+  Appendix~\ref{sec:born-lagrangian_derivation} supplies neither a source term nor a time-derivative structure.
+  No term linear in the ordering rate $\mathcal{D}_{\mathrm{loc}}\chi_{\mathrm{eff}}$ follows from the constraint, so
+  no such term is included and monotonicity is not obtained from Eq.~\eqref{eq:leff_equation}.
+  A coupling of Eq.~\eqref{eq:leff_equation} to the source density with the normalization of
+  Section~\ref{subsec:microscopic-origin-of-the-coupling-tensor-and-the-poisson-equation} is not available: as
+  stated in Section~\ref{subsec:hamiltonian-derivation}, the dimensional normalization relating
+  $\chi_{\mathrm{eff}}$ to $\Phi/c^2$ is an open problem.
+  No nonlinear field equation for $\chi_{\mathrm{eff}}$ with a gravitational source is therefore derived here.
+
+  This Born--Infeld-like density is an \emph{auxiliary variational
 representation}.
   It does not define a fundamental action principle, nor equations of motion
   for the $\chi$ substrate.
@@ -47,14 +36,14 @@ representation}.
   phenomenology.
 
   The physical interpretation is discussed in
-  Appendix~\ref{subsec:hydrodynamic-limit}, and the mathematical consistency
-  with the relational dynamics is established in
-  Appendix~\ref{sec:born-lagrangian_derivation}.
+  Appendix~\ref{subsec:hydrodynamic-limit}; Appendix~\ref{sec:born-lagrangian_derivation} obtains the
+  square-root form from the relational constraint, up to normalization, and fixes nothing beyond it.
 
   \paragraph*{Connection to Emergent Geometry.}
-    In regimes where a geometric description is applicable, the Hessian of
-    $\mathcal{L}_{\text{eff}}$ defines an emergent metric tensor~$g_{\mu\nu}$,
-    summarizing the effective geometric regularities of projected configurations.
+    The Hessian of $\mathcal{L}_{\text{eff}}$ with respect to $\nabla\chi_{\mathrm{eff}}$ is a spatial tensor.
+    An emergent spacetime metric~$g_{\mu\nu}$ would require the dependence of the effective density on the
+    time derivative of $\chi_{\mathrm{eff}}$, which Appendix~\ref{sec:born-lagrangian_derivation} leaves unfixed;
+    its construction from the Hessian is missing.
 
   \paragraph*{Why This Is Not a Scalar--Tensor Theory.}
     \label{subsec:not-scalar-tensor}
@@ -82,15 +71,14 @@ representation}.
   smooth quasi-injective update.
 
   In the macroscopic limit, one may introduce an operational acceleration
-  proxy $a_\star$ marking the onset of the saturated response.
-  Dimensional consistency and bounded transport jointly imply that this
-  threshold must scale inversely with the local descriptive resolution~$\ell$
-  of the projected state~$U$.
-  We therefore parametrize
-  \begin{equation}
-    a_\star \sim \kappa \frac{b_{\chi}}{\ell},
-  \end{equation}
-  where $\kappa$ is a dimensionless normalization factor encoding the
-  convention adopted for the projective mapping~$\Pi$.
-  The role of $\ell$ and its scale dependence are discussed in
+  proxy $a_\star$ marking the onset of the saturated response, at the local descriptive resolution~$\ell$ of the
+  projected state~$U$.
+  The dimension of $b_{\chi}$ is not fixed in this paper: it is read as a transport speed, of which $c$ is the
+  projection (Appendix~\ref{subsec:constants-and-emergent-limits}), and as a rate entering a bandwidth
+  (Section~\ref{subsec:projective-resolvability-bound}).
+  Under neither reading is $b_{\chi}/\ell$ an acceleration, so a form $a_\star \sim \kappa\, b_{\chi}/\ell$ with
+  $\kappa$ dimensionless is not dimensionally consistent.
+  Relating $a_\star$ to $b_{\chi}$ and $\ell$ requires the dimension of $b_{\chi}$ to be fixed, which is not done
+  here; no scaling of $a_\star$ with $\ell$ is claimed.
+  The role of $\ell$ is discussed in
   Section~\ref{subsec:projective-resolvability-bound}.
