@@ -173,7 +173,10 @@ Within Cosmochrony:
   identification with electric charge is not derived
 - the triviality of $\pi_2$ holds on a chosen domain of the Hopf base
   and does not exclude magnetic monopoles, whose absence is open
-- gravitation is read as sustained inhibition of relaxation; its relation to general relativity is conditional:
+- <!-- claimnode wp.readme.gravitation | kind=summary; asserts=conditional; statement=the relation to GR is conditional:
+  Poisson postulated; Einstein sector matched, Riemannian; summarises=wp.grav.einstein-sector, wp.grav.lorentzian-open;
+  assumes=wp.grav.poisson-postulate, ext.h.matching, ext.h.riemannian -->
+  gravitation is read as sustained inhibition of relaxation; its relation to general relativity is conditional:
   the Newtonian limit rests on a Poisson-type relation postulated and matched to Newtonian gravity, and the
   Einstein sector holds at leading local order only under matched coefficients and for a supplied Riemannian
   metric, with the Lorentzian continuation open
@@ -232,7 +235,10 @@ The framework yields concrete, falsifiable predictions:
 
 Cosmochrony is:
 
-- **structurally constrained**: every effective description is stated
+- <!-- claimnode wp.readme.hypotheses | kind=summary; asserts=conditional; statement=effective descriptions are stated
+  under explicit hypotheses, some postulates matched to physics; uses=wp.grav.poisson-postulate[example];
+  omits=*[programme-level statement] -->
+  **structurally constrained**: every effective description is stated
   under explicit hypotheses, some of them postulates matched to known physics (such as the weak-field Poisson
   relation), with proved results, structurally motivated consequences, and open problems clearly distinguished
 - **phenomenologically incomplete**: a research programme, not a
@@ -250,7 +256,11 @@ It **does** provide:
 - a coherent and explicitly stated minimal ontology
 - proved emergence of Schrödinger dynamics under explicit structural
   hypotheses
-- well-defined effective limits connecting to QM and the Standard Model structure, and a conditional connection to GR
+- <!-- claimnode wp.readme.effective-limits | kind=summary; asserts=conditional; statement=a conditional connection to
+  GR (Einstein sector at leading local order, matched, Riemannian); summarises=wp.s13.relation-gr;
+  assumes=ext.h.matching, ext.h.riemannian; omits=*[one-line item; the conditions are stated in the gravitation item]
+  -->
+  well-defined effective limits connecting to QM and the Standard Model structure, and a conditional connection to GR
   (an Einstein sector at leading local order under matched coefficients, for a supplied Riemannian metric)
 - quantitative directions and falsifiable predictions
 
@@ -316,6 +326,9 @@ or potential extensions.
 
 ## Current version
 
+<!-- claimnode wp.readme.release-327 | kind=summary; asserts=conditional; statement=release note of 3.27: GR-recovery
+  statements bounded by Sections 7.3, 7.4 and 8.6; summarises=wp.s13.relation-gr, wp.appC.deflection, wp.grav.gw-tensor;
+  omits=*[release note] -->
 Version 3.27 bounds the white paper's statements about the recovery of general relativity by the conditions already
 stated in Sections 7.3, 7.4 and 8.6 (lot S13). Section 13.1 no longer states that general relativity is recovered: the
 weak-field Poisson-type relation is postulated and matched to Newtonian gravity, the Schwarzschild exterior is exact

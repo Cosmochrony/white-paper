@@ -18,10 +18,17 @@
   where $R$ is the Ricci scalar of the effective metric and $F(\chi)$
   parametrizes how the projective ordering structure is encoded in the
   geometric description.
+  \claimnode{wp.appA.hyp-F-constant}{kind=hypothesis; asserts=open; sentences=1; statement=F(chi) is constant}%
+  \claimnode{wp.appA.FR-einstein}{kind=result; asserts=conditional; sentences=2; statement=F(chi) R is scalar-tensor
+    unless F is constant, then Einstein form; F and G_eff not supplied; uses=wp.grav.not-scalar-tensor[excludes
+    non-constant F]; assumes=wp.appA.hyp-F-constant}%
   Read as a field Lagrangian with a non-constant $F(\chi)$, this density would be of scalar--tensor type, which
   Section~\ref{subsec:not-scalar-tensor} excludes; it is consistent with that section only for constant $F$, in
   which case its metric field equations take Einstein form.
   Neither $F$ nor $G_{\text{eff}}$ is supplied here.
+  \claimnode{wp.appA.FR-universality}{kind=interpretation; asserts=interpretive; sentences=1; statement=Einstein-like
+    equations would reflect the universality of geometric descriptions; uses=wp.appA.FR-einstein;
+    assumes=wp.grav.hyp-local-covariant}%
   Under the hypotheses of Section~\ref{subsec:einstein-equilibrium-principle} (a local, generally covariant,
   second-order metric description in four dimensions), Einstein-like field equations would reflect the universality
   of geometric descriptions for slowly varying collective phenomena.

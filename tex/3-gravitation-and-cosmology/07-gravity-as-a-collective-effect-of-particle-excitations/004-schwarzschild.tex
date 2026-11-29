@@ -43,7 +43,13 @@
       + r^2 d\Omega^2.
       \label{eq:metric_from_N}
     \end{equation}
+    \claimnode{wp.grav.temporal-identification}{kind=identification; asserts=matched; sentences=1; statement=the
+      weak-field identification fixes the temporal coefficient N^2 from the potential;
+      uses=wp.grav.poisson-postulate[weak-field potential]}%
     The weak-field identification fixes only the temporal coefficient.
+    \claimnode{wp.grav.schwarzschild-spatial}{kind=result; asserts=conditional; sentences=1; statement=the
+      Schwarzschild spatial coefficients hold under the closure g_rr = N^-2;
+      uses=wp.grav.temporal-identification[temporal coefficient]; assumes=wp.grav.closure-ftfr}%
     The choice $g_{rr} = N^{-2}$ is the closure $f_t f_r = 1$ discussed in Section~\ref{sec:injectivity-domain}, an
     additional input rather than a consequence of that identification; the spatial coefficients below hold under it.
     In the weak-field limit:
@@ -97,6 +103,9 @@
       1 + \frac{\Phi(r_{\mathrm{emit}})
       -\Phi(r_{\mathrm{obs}})}{c^2}.
     \end{equation}
+    \claimnode{wp.grav.deflection}{kind=result; asserts=conditional; sentences=1; statement=deflection 4 G M / (b
+      c^2); half of the factor 4 comes from g_rr and depends on the closure; uses=wp.grav.schwarzschild-spatial[g_rr =
+      N^-2], wp.grav.temporal-identification[g_tt]; assumes=wp.grav.closure-ftfr}%
     Under the same closure, light deflection yields the standard angle
     \begin{equation}
       \Delta\varphi \;\simeq\;
