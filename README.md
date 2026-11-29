@@ -173,8 +173,10 @@ Within Cosmochrony:
   identification with electric charge is not derived
 - the triviality of $\pi_2$ holds on a chosen domain of the Hopf base
   and does not exclude magnetic monopoles, whose absence is open
-- gravitation arises from sustained inhibition of relaxation,
-  recovering general-relativistic behaviour in appropriate regimes
+- gravitation is read as sustained inhibition of relaxation; its relation to general relativity is conditional:
+  the Newtonian limit rests on a Poisson-type relation postulated and matched to Newtonian gravity, and the
+  Einstein sector holds at leading local order only under matched coefficients and for a supplied Riemannian
+  metric, with the Lorentzian continuation open
 
 ## Quantum-like Phenomena
 
@@ -230,9 +232,9 @@ The framework yields concrete, falsifiable predictions:
 
 Cosmochrony is:
 
-- **structurally constrained**: every effective description is derived
-  under explicit hypotheses, with proved results, structurally motivated
-  consequences, and open problems clearly distinguished
+- **structurally constrained**: every effective description is stated
+  under explicit hypotheses, some of them postulates matched to known physics (such as the weak-field Poisson
+  relation), with proved results, structurally motivated consequences, and open problems clearly distinguished
 - **phenomenologically incomplete**: a research programme, not a
   finished theory
 
@@ -248,8 +250,8 @@ It **does** provide:
 - a coherent and explicitly stated minimal ontology
 - proved emergence of Schrödinger dynamics under explicit structural
   hypotheses
-- well-defined effective limits connecting to GR, QM, and the Standard
-  Model structure
+- well-defined effective limits connecting to QM and the Standard Model structure, and a conditional connection to GR
+  (an Einstein sector at leading local order under matched coefficients, for a supplied Riemannian metric)
 - quantitative directions and falsifiable predictions
 
 ## Companion Papers
