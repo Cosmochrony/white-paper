@@ -4,7 +4,22 @@
   Section~\ref{subsec:recovery-of-the-schwarzschild-metric} matches the weak-field expansion of the Schwarzschild
   exterior under the ansatz $g_{rr} = N^{-2}$.
   \claimnode{wp.grav.closure-ftfr}{kind=closure; asserts=supplied; sentences=1; statement=g_rr = N^-2 is the closure
-    f_t f_r = 1, an external dynamical input}%
+    f_t f_r = 1 of a static spherically symmetric line element, an external dynamical input, not a consequence of flux
+    conservation}%
+  \claimnode{wp.grav.schwarzschild-leading}{kind=result; asserts=conditional; sentences=1; statement=with the
+    weak-field identification alone, the Schwarzschild form holds only to leading order in r_s/r;
+    uses=wp.grav.temporal-identification[weak-field identification alone]}%
+  \claimnode{wp.grav.hyp-exterior-homogeneity}{kind=hypothesis; asserts=supplied; sentences=1; statement=exterior
+    homogeneity}%
+  \claimnode{wp.grav.hyp-exact-temporal-identification}{kind=hypothesis; asserts=supplied; sentences=1; statement=an
+    exact temporal identification with vanishing asymptotic potential}%
+  \claimnode{wp.grav.hyp-capacity-analysis}{kind=hypothesis; asserts=supplied; sentences=1; statement=the hypotheses
+    of the bounded-capacity analysis (continuum limit, asymptotic normalisation)}%
+  \claimnode{wp.grav.schwarzschild-exact}{kind=result; asserts=conditional; sentences=1; statement=the exterior
+    geometry is exactly Schwarzschild under the closure, exterior homogeneity and an exact temporal identification;
+    these are sufficient conditions (Beau2026c); assumes=wp.grav.closure-ftfr, wp.grav.hyp-exterior-homogeneity,
+    wp.grav.hyp-exact-temporal-identification[vanishing asymptotic potential], wp.grav.hyp-capacity-analysis[continuum
+    limit, asymptotic normalisation]}%
   That ansatz is the closure $f_t f_r = 1$ of a static spherically symmetric line element, which the bounded-capacity
   analysis identifies as an external dynamical input, not a consequence of flux conservation: with the weak-field
   identification alone, the Schwarzschild form holds only to leading order in $r_s/r$, and the exterior
@@ -25,6 +40,8 @@
     observables, and the relational dynamics admits a geometric description in terms of
     a smooth metric $g_{\mu\nu}$.
 
+    \claimnode{wp.grav.injectivity-criterion}{kind=open; asserts=open; sentences=2; statement=the schematic
+      injectivity criterion is a proposal and a missing construction, not a derived injectivity condition}%
     A schematic criterion compares the projective resolution scale $\ell_\chi$ to the local curvature scale of
     the effective geometry.
     It is a proposal: no source relates the local injectivity of~$\Pi$ to curvature invariants in projective units,

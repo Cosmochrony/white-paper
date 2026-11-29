@@ -163,6 +163,13 @@
     \end{equation}
     where~$A_g = -\nabla_g^2$ is the Laplace-type operator on a supplied Riemannian metric
     (~\cite[Sec.~2, Sec.~4]{Beau2026h}).
+    \claimnode{wp.grav.einstein-sector}{kind=result; asserts=conditional; sentences=3; statement=if the stationarity
+      condition is imposed, the renormalised variation of S_Pi, with matched coefficients, c_EH non-zero and the
+      power-counting condition, yields the source-free Einstein equations with a cosmological term; domain=leading local
+      order; supplied Riemannian metric; uses=ext.h.einstein-dominance[locally dominant Einstein term];
+      assumes=wp.grav.hyp-stationarity[delta S_Pi / delta g = 0 imposed], ext.h.matching[finite renormalized
+      coefficients supplied by a matching condition; c_EH non-zero], ext.h.riemannian[A_g on a supplied Riemannian
+      metric]; limited_by=wp.grav.lorentzian-open[Riemannian only; Lorentzian continuation not established]}%
     Once its finite renormalized coefficients are supplied by a matching condition, the renormalised metric variation
     of~$S_\Pi[g]$ decomposes as
     \begin{equation}
@@ -175,22 +182,24 @@
     power-counting condition on the renormalized coefficient ratio holds~\cite{Beau2026h}.
     The finite value and sign of $c_{\mathrm{EH}}$, and the observed Newton constant, are not predicted by this
     determinant alone.
-    \claimnode{wp.grav.einstein-sector}{kind=result; asserts=conditional; sentences=1; statement=stationarity of S_Pi
-      yields the source-free Einstein equations with a cosmological term; domain=leading local order; Riemannian metric;
-      uses=ext.h.einstein-dominance[locally dominant Einstein response]; assumes=ext.h.matching[c_EH matched and
-      non-zero; power-counting condition], ext.h.riemannian}%
+    \claimnode{wp.grav.hyp-stationarity}{kind=hypothesis; asserts=supplied; sentences=1; statement=the stationarity
+      condition delta S_Pi / delta g = 0 is imposed, not derived (if imposed)}%
     Under these conditions, the stationarity condition~$\delta S_\Pi[g]/\delta g^{\mu\nu} = 0$, if imposed, yields
     the source-free Einstein equations, with a cosmological term, at leading local order, for a Riemannian metric.
     \claimnode{wp.grav.lorentzian-open}{kind=open; asserts=open; sentences=2; statement=no Lorentzian counterpart of
-      S_Pi; the Lorentzian continuation of the Einstein sector is open}%
+      S_Pi; the continuation of the Einstein-sector statement to the Lorentzian effective metric, and the reading of
+      stationarity as an equilibrium requirement of the projection, are not established}%
     A Lorentzian counterpart of~$S_\Pi$ is not available: it would require an in-in construction on a closed time
     path, which is open~\cite{Beau2026i}.
     The continuation of this conditional statement to the Lorentzian effective metric, and the reading of
     stationarity as an equilibrium requirement of the projection at each step of the cascade, are therefore not
     established.
-    \claimnode{wp.grav.closure-AB}{kind=closure; asserts=supplied; sentences=1; statement=A = B^-1 is an additional
-      dynamical closure, supplied conditionally on matched coefficients; identifies=wp.grav.closure-ftfr[A = B^-1 in
-      areal coordinates is the closure f_t f_r = 1]}%
+    \claimnode{wp.grav.closure-AB}{kind=closure; asserts=supplied; sentences=2; statement=A = B^-1 is an additional
+      dynamical closure, not a consequence of flux conservation, supplied conditionally on independently matched
+      coefficients by the spectral stationarity route; equivalent to R^t_t = R^r_r given the asymptotic normalization;
+      uses=wp.grav.einstein-sector[spectral stationarity route of the companion gravity papers, as the text states];
+      assumes=ext.h.matching[independently matched coefficients]; identifies=wp.grav.closure-ftfr[A = B^-1 in areal
+      coordinates is f_t f_r = 1; g_rr = N^-2 is it given g_tt = -N^2 exactly]}%
     In a static spherically symmetric line element written in areal coordinates,
     $ds^2 = -A(r)\,c^2dt^2 + B(r)\,dr^2 + r^2d\Omega^2$, the relation $A(r) = B(r)^{-1}$ satisfied by the
     Schwarzschild solution is an additional dynamical closure, not a

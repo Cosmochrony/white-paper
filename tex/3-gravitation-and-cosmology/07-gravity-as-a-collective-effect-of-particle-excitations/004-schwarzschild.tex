@@ -12,6 +12,9 @@
       \frac{D^\chi_{\mathrm{loc}}(r)}{D^\chi_0},
       \qquad 0 < N(r)\le 1 ,
     \end{equation}
+    \claimnode{wp.grav.temporal-identification}{kind=identification; asserts=matched; statement=the weak-field
+      identification D_loc/D_0 = 1 + Phi/c^2 fixes the temporal coefficient N from the potential;
+      uses=wp.grav.poisson-postulate[weak-field potential]}%
     where $D^\chi_{\mathrm{loc}}$ denotes the local ordering rate $\mathcal{D}_{\mathrm{loc}}\chi_{\mathrm{eff}}$ and
     $D^\chi_0 = \mathcal{D}_0 = c$ its unconstrained value (Section~\ref{subsec:hamiltonian-derivation}),
     with the weak-field identification
@@ -43,12 +46,9 @@
       + r^2 d\Omega^2.
       \label{eq:metric_from_N}
     \end{equation}
-    \claimnode{wp.grav.temporal-identification}{kind=identification; asserts=matched; sentences=1; statement=the
-      weak-field identification fixes the temporal coefficient N^2 from the potential;
-      uses=wp.grav.poisson-postulate[weak-field potential]}%
     The weak-field identification fixes only the temporal coefficient.
-    \claimnode{wp.grav.schwarzschild-spatial}{kind=result; asserts=conditional; sentences=1; statement=the
-      Schwarzschild spatial coefficients hold under the closure g_rr = N^-2;
+    \claimnode{wp.grav.schwarzschild-spatial}{kind=result; asserts=conditional; statement=with the line element -N^2
+      c^2 dt^2 + N^-2 dr^2, the Schwarzschild spatial coefficients hold under the closure g_rr = N^-2;
       uses=wp.grav.temporal-identification[temporal coefficient]; assumes=wp.grav.closure-ftfr}%
     The choice $g_{rr} = N^{-2}$ is the closure $f_t f_r = 1$ discussed in Section~\ref{sec:injectivity-domain}, an
     additional input rather than a consequence of that identification; the spatial coefficients below hold under it.
