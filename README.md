@@ -316,6 +316,23 @@ or potential extensions.
 
 ## Current version
 
+Version 3.27 bounds the white paper's statements about the recovery of general relativity by the conditions already
+stated in Sections 7.3, 7.4 and 8.6 (lot S13). Section 13.1 no longer states that general relativity is recovered: the
+weak-field Poisson-type relation is postulated and matched to Newtonian gravity, the Schwarzschild exterior is exact
+only under a supplied closure, and the source-free Einstein equations, with a cosmological term, follow at leading
+local order only under the matched coefficients of the gravity paper and for a supplied Riemannian metric; the
+Einstein coefficient and the Newton constant are not predicted and the Lorentzian continuation is open. The abstract,
+the introduction, the introduction of Part 3, the consistency paragraph of Section 2, the gravity and cosmology
+summaries, Section 13.3, the conclusion and Appendices A, B.6 and D.1 are calibrated accordingly, and the open
+gravitational items are listed among the open challenges. In Appendix C.5 the light-deflection calculation is
+corrected: the stated refractive index $1 + GM/(c^2 r)$ gives $2GM/(bc^2)$, and the standard $4GM/(bc^2)$ requires the
+closure $g_{rr} = N^{-2}$, which supplies half of the factor 4; Section 7.11 states the same condition for the factor
+2 of the lensing potential. The scalar mode $\delta\chi$ of Appendix C.5 is distinguished from the tensor sector of
+gravitational waves, whose Lorentzian transverse-traceless kernel is posited in the companion paper; Section 7.7
+states luminal propagation only under that posit and no longer claims energy transport. In Appendix A.1 the effective
+density $F(\chi)\,R$ is of scalar-tensor type unless F is constant, which Section 3.4 requires. No result, proof or
+prediction is added.
+
 Version 3.26 corrects the dimensional and dynamical residuals of the white paper (lot C09). The nonlinear
 Born–Infeld-type Poisson relation of Section 3.2, the source and ordering-rate terms of the effective Lagrangian of
 Section 3.4 and the source form of Appendices A.4 and A.7 are withdrawn as they stand: with $\chi_{\mathrm{eff}}$ a length, the
@@ -323,8 +340,8 @@ Poisson relation and the A.4/A.7 source form have two sides differing by one pow
 neither the source nor the ordering-rate term, and the dimensional normalization relating $\chi_{\mathrm{eff}}$ to $\Phi/c^2$ is
 stated as an open problem. The linear Poisson-type relation for $\Phi$ is stated as a postulate matched to Newtonian gravity, the Hessian
 metric as a missing construction, and the acceleration proxy $a_\star \sim \kappa\, b_\chi/\ell$ as not dimensionally consistent under either
-reading of $b_\chi$ used in the paper (a speed or a rate). Section 7.4 names the closure $g_{rr} = N^{-2}$ on which its spatial coefficients and the
-light-deflection factor depend. In Section 8.6 the source-free Einstein equations, with a cosmological term, follow at leading local order from the spectral entropy functional
+reading of $b_\chi$ used in the paper (a speed or a rate). Section 7.4 names the closure $g_{rr} = N^{-2}$ on which its spatial coefficients depend, as does half of the
+factor 4 in the light-deflection angle. In Section 8.6 the source-free Einstein equations, with a cosmological term, follow at leading local order from the spectral entropy functional
 only under the matched coefficients of the gravity paper and for a Riemannian metric; the Lorentzian continuation is
 open, and $A(r) = B(r)^{-1}$, whose coefficient form refers to areal coordinates, is a closure equivalent, given the asymptotic normalization, to $R^t{}_t = R^r{}_r$. The functional form $\alpha =
 \mathcal{F}(\ldots/K_0)$ is withdrawn, since a dimensionless $\alpha$ cannot depend on $K_0$ alone. The Lamb-shift estimate, its claimed
