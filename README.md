@@ -175,11 +175,12 @@ Within Cosmochrony:
   and does not exclude magnetic monopoles, whose absence is open
 - gravitation is read as sustained inhibition of relaxation; its relation to general relativity is conditional:
   the Newtonian limit rests on a Poisson-type relation postulated and matched to Newtonian gravity, and the
-  Einstein sector holds at leading local order only under matched coefficients and for a supplied Riemannian
-  metric, with the Lorentzian continuation open
+  Einstein sector holds at leading local order only if a stationarity condition is imposed, under matched
+  coefficients and for a supplied Riemannian metric, with the Lorentzian continuation open
   <!-- claimnode wp.readme.gravitation | kind=summary; asserts=conditional; statement=the relation to GR is
-  conditional: Poisson postulated; Einstein sector matched, Riemannian; summarises=wp.grav.einstein-sector,
-  wp.grav.lorentzian-open; assumes=wp.grav.poisson-postulate, ext.h.matching, ext.h.riemannian,
+  conditional: Poisson postulated; Einstein sector under imposed stationarity, matched, Riemannian;
+  summarises=wp.grav.einstein-sector, wp.grav.lorentzian-open; assumes=wp.grav.poisson-postulate,
+  wp.grav.hyp-stationarity[imposed], ext.h.matching, ext.h.riemannian,
   wp.grav.newton-matching[stated as: matched to Newtonian gravity] -->
 
 ## Quantum-like Phenomena
@@ -258,10 +259,11 @@ It **does** provide:
 - proved emergence of Schrödinger dynamics under explicit structural
   hypotheses
 - well-defined effective limits connecting to QM and the Standard Model structure, and a conditional connection to GR
-  (an Einstein sector at leading local order under matched coefficients, for a supplied Riemannian metric)
+  (an Einstein sector at leading local order under an imposed stationarity condition and matched coefficients, for
+  a supplied Riemannian metric)
   <!-- claimnode wp.readme.effective-limits | kind=summary; asserts=conditional; statement=a conditional connection to
-  GR (Einstein sector at leading local order, matched, Riemannian); summarises=wp.grav.einstein-sector;
-  assumes=ext.h.matching, ext.h.riemannian; omits=wp.grav.lorentzian-open[stated in the gravitation item of the same
+  GR (Einstein sector at leading local order, imposed stationarity, matched, Riemannian);
+  summarises=wp.grav.einstein-sector; assumes=wp.grav.hyp-stationarity[imposed], ext.h.matching, ext.h.riemannian; omits=wp.grav.lorentzian-open[stated in the gravitation item of the same
   README] -->
 - quantitative directions and falsifiable predictions
 
@@ -326,6 +328,21 @@ Please open an issue to discuss conceptual points, technical details,
 or potential extensions.
 
 ## Current version
+
+<!-- claimnode wp.readme.release-328 | kind=summary; asserts=conditional; statement=release note of 3.28: the
+stationarity condition of the Einstein sector is imposed, not derived, in every summary; summarises=wp.s13.relation-gr,
+wp.grav.einstein-sector, wp.grav.gw-tensor, wp.appC.gw-luminal, wp.grav.schwarzschild-exact; omits=*[release note] -->
+Version 3.28 states, wherever the white paper summarises the Einstein sector, the condition already stated in Section
+8.6: the stationarity of the spectral entropy functional is imposed, not derived, and its reading as an equilibrium
+requirement of the projection is not established (lot STAT). The abstract, the introduction of Part 3, the consistency
+paragraph of Section 2, the gravity and cosmology summaries, Section 13.1, the conclusion, Appendix B.6 and this README
+now carry that condition; Section 8.14 states that large-scale gravitational behavior is not derived, and Appendix B.6
+that the Lorentzian continuation is open. Section 13.1 lists the sufficient conditions for an exact Schwarzschild
+exterior (the supplied closure, exterior homogeneity and an exact temporal identification, within the hypotheses of
+the bounded-capacity analysis), and Sections 2 and 13.1 state that the leading-order Schwarzschild coefficients rest on
+the weak-field identification of the temporal coefficient. Section 7.12 and Appendix C.5 state that luminal
+propagation of gravitational waves also requires $c_{\mathrm{EH}} \neq 0$. The Section 7.3 paragraph is retitled
+"Einstein's Equations and the Lovelock Restriction". No result, proof or prediction is added or withdrawn.
 
 <!-- claimnode wp.readme.release-327 | kind=summary; asserts=conditional; statement=release note of 3.27: GR-recovery
 statements bounded by Sections 7.3, 7.4 and 8.6; summarises=wp.s13.relation-gr, wp.appC.deflection, wp.grav.gw-tensor,
