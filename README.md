@@ -179,9 +179,9 @@ Within Cosmochrony:
   is imposed (it is not derived), under matched coefficients and for a supplied Riemannian metric, with the Lorentzian
   continuation open
   <!-- claimnode wp.readme.gravitation | kind=summary; asserts=conditional; statement=the relation to GR is
-  conditional: Poisson postulated; Einstein equations under imposed stationarity, matched, Riemannian;
+  conditional: Poisson postulated; Einstein equations if stationarity is imposed, matched, Riemannian;
   summarises=wp.grav.einstein-sector, wp.grav.lorentzian-open; assumes=wp.grav.poisson-postulate,
-  wp.grav.hyp-stationarity[imposed], ext.h.matching, ext.h.riemannian,
+  wp.grav.hyp-stationarity[if imposed], ext.h.matching, ext.h.riemannian,
   wp.grav.newton-matching[stated as: matched to Newtonian gravity] -->
 
 ## Quantum-like Phenomena
@@ -263,8 +263,8 @@ It **does** provide:
   (the source-free Einstein equations, with a cosmological term, at leading local order if a stationarity condition is
   imposed, under matched coefficients and for a supplied Riemannian metric)
   <!-- claimnode wp.readme.effective-limits | kind=summary; asserts=conditional; statement=a conditional connection to
-  GR (Einstein equations at leading local order, imposed stationarity, matched, Riemannian);
-  summarises=wp.grav.einstein-sector; assumes=wp.grav.hyp-stationarity[imposed], ext.h.matching, ext.h.riemannian;
+  GR (Einstein equations at leading local order, if stationarity is imposed, matched, Riemannian);
+  summarises=wp.grav.einstein-sector; assumes=wp.grav.hyp-stationarity[if imposed], ext.h.matching, ext.h.riemannian;
   omits=wp.grav.lorentzian-open[stated in the gravitation item of the same README] -->
 - quantitative directions and falsifiable predictions
 
@@ -331,26 +331,39 @@ or potential extensions.
 ## Current version
 
 <!-- claimnode wp.readme.release-328 | kind=summary; asserts=conditional; statement=release note of 3.28: the
-listed summaries state the Einstein equations under imposed stationarity; luminal speed for the massless branch;
-summarises=wp.s13.relation-gr,
-wp.grav.einstein-sector, wp.grav.gw-tensor, wp.appC.gw-luminal, wp.grav.schwarzschild-exact; omits=*[release note] -->
+listed summaries state the Einstein equations if stationarity is imposed; luminal speed for the massless branch;
+summarises=wp.s13.relation-gr, wp.grav.einstein-sector, wp.grav.gw-tensor, wp.appC.gw-luminal, wp.s12.gw-speed,
+wp.grav.schwarzschild-leading, wp.grav.schwarzschild-exact, wp.grav.lorentzian-open;
+cites=wp.s13.open-gravity[the items added to Section 13.14];
+assumes=wp.grav.hyp-stationarity[if imposed], ext.h.matching, ext.h.riemannian, wp.grav.closure-ftfr,
+wp.grav.temporal-identification, wp.grav.hyp-exterior-homogeneity, wp.grav.hyp-exact-temporal-identification,
+wp.grav.hyp-capacity-analysis, ext.i.tt-kernel-posit, ext.i.cEH-nonzero;
+omits=ext.c.hyp-exterior-homogeneity[named as the paper's own hypothesis; source not cited],
+ext.c.hyp-exact-temporal-identification[named as the paper's own hypothesis; source not cited],
+wp.grav.hyp-local-covariant[the Lovelock sentence of Section 13.1 is unchanged by 3.28],
+wp.grav.newton-matching[the weak-field sentence of Section 13.1 is unchanged by 3.28],
+wp.grav.poisson-postulate[the weak-field sentence of Section 13.1 is unchanged by 3.28],
+wp.grav.evolution-no-poisson[the weak-field sentence of Section 13.1 is unchanged by 3.28] -->
 Version 3.28 adds to the white paper's summaries of the Einstein equations the condition already stated in Section 8.6
-(lot STAT): the source-free Einstein equations, with a cosmological term, are obtained at leading local order if the
-stationarity of the spectral entropy functional is imposed. The abstract, the introduction of Part 3, the consistency
-paragraph of Section 2, the gravity and cosmology summaries (Sections 7.12 and 8.14), the two closing summaries of
-Section 8.6, Section 13.1, the conclusion, Appendix B.6 and two items of this README state that condition; the
-abstract, Sections 8.14 and 13.1, the conclusion, Appendix B.6 and the gravitation item of this README also state that
-it is not derived, and Section 13.1 that its reading as an equilibrium requirement of the projection is not
-established. Section 8.14 states that large-scale gravitational behavior is not derived, and Appendix B.6 that the
-Lorentzian continuation is open. Sections 7.5 and 13.1 state that the leading-order Schwarzschild exterior depends on
-the supplied closure as well as on the weak-field identification of the temporal coefficient, and Section 13.1 lists
-the further sufficient conditions for an exact exterior (exterior homogeneity and an exact temporal identification
-with vanishing asymptotic potential, within the hypotheses of the bounded-capacity analysis). Sections 2 and 7.12 name
-the weak-field identification on which time dilation rests. Sections 7.12 and 12.3 and Appendix C.5 state that luminal
-propagation of gravitational waves is established only for the massless branch of the posited kernel and for a
-non-zero coefficient $c_{\mathrm{EH}}$ of that kernel. The open gravitational items of Section 13.14 now include a
-derivation of the stationarity condition and its equilibrium reading. The Section 7.3 paragraph is retitled
-"Einstein's Equations and the Lovelock Restriction". No result, proof or prediction is added or withdrawn.
+(lot STAT): the source-free Einstein equations, with a cosmological term, are obtained at leading local order, under
+matched coefficients and for a supplied Riemannian metric, if the stationarity of the spectral entropy functional is
+imposed. The abstract, the introduction of Part 3, the consistency paragraph of Section 2, the gravity and cosmology
+summaries (Sections 7.12 and 8.14), the two closing summaries of Section 8.6, Section 13.1, the conclusion, Appendix
+B.6 and two items of this README state that condition; the abstract, Sections 8.14 and 13.1, the conclusion, Appendix
+B.6 and the gravitation item of this README also state that it is not derived, and Section 13.1 that its reading as an
+equilibrium requirement of the projection is not established. Section 8.14 states that large-scale gravitational
+behavior is not derived, and Appendix B.6 that the Lorentzian continuation is open. Sections 7.5 and 13.1 state that
+the leading-order Schwarzschild exterior depends on the supplied closure as well as on the weak-field identification
+of the temporal coefficient, and Section 13.1 lists the sufficient conditions under which it is exact (exterior
+homogeneity and an exact temporal identification, with vanishing asymptotic potential, within the hypotheses of the
+bounded-capacity analysis); Section 7.5 no longer reads as if the weak-field identification alone sufficed. Sections 2
+and 7.12 name the weak-field identification on which time dilation rests. Sections 7.12 and 12.3 and Appendix C.5
+state that luminal propagation of gravitational waves is established only for the massless branch of the posited
+kernel and for a non-zero coefficient $c_{\mathrm{EH}}$ of that kernel; Section 12.3 adds that this holds for the
+linearization about Minkowski spacetime, not near compact objects, and no longer states luminal propagation
+unconditionally. The open gravitational items of Section 13.14 now include a derivation of the stationarity condition
+and its equilibrium reading. The Section 7.3 paragraph is retitled "Einstein's Equations and the Lovelock
+Restriction". No result, proof or prediction is added or withdrawn.
 
 <!-- claimnode wp.readme.release-327 | kind=summary; asserts=conditional; statement=release note of 3.27: GR-recovery
 statements bounded by Sections 7.3, 7.4 and 8.6; summarises=wp.s13.relation-gr, wp.appC.deflection, wp.grav.gw-tensor,
