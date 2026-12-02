@@ -7,10 +7,12 @@
     f_t f_r = 1 of a static spherically symmetric line element, an external dynamical input, not a consequence of flux
     conservation; identifies=ext.c.closure-dynamical[the same closure f_t f_r = 1, which the bounded-capacity analysis
     identifies as external dynamical input]}%
-  \claimnode{wp.grav.schwarzschild-leading}{kind=result; asserts=conditional; sentences=1; statement=with the
-    weak-field identification alone, the Schwarzschild form holds only to leading order in r_s/r;
-    summarises=ext.c.schwarzschild-conditional[leading order with the weak-field identification alone];
-    uses=wp.grav.temporal-identification[weak-field identification alone]}%
+  \claimnode{wp.grav.schwarzschild-leading}{kind=result; asserts=conditional; sentences=1; statement=under the
+    closure and with the weak-field identification in place of the exact one, the Schwarzschild form holds only to
+    leading order in r_s/r; summarises=ext.c.schwarzschild-conditional[leading order with the weak-field
+    identification, read with the closure the source requires for the Schwarzschild form];
+    uses=wp.grav.temporal-identification[weak-field identification]; assumes=wp.grav.closure-ftfr[spatial
+    coefficient]}%
   \claimnode{wp.grav.hyp-exterior-homogeneity}{kind=hypothesis; asserts=supplied; sentences=1; statement=exterior
     homogeneity}%
   \claimnode{wp.grav.hyp-exact-temporal-identification}{kind=hypothesis; asserts=supplied; sentences=1; statement=an
@@ -23,8 +25,9 @@
     assumes=wp.grav.closure-ftfr, wp.grav.hyp-exterior-homogeneity, wp.grav.hyp-exact-temporal-identification[vanishing
     asymptotic potential], wp.grav.hyp-capacity-analysis[continuum limit, asymptotic normalisation]}%
   That ansatz is the closure $f_t f_r = 1$ of a static spherically symmetric line element, which the bounded-capacity
-  analysis identifies as an external dynamical input, not a consequence of flux conservation: with the weak-field
-  identification alone, the Schwarzschild form holds only to leading order in $r_s/r$, and the exterior
+  analysis identifies as an external dynamical input, not a consequence of flux conservation: under that
+  closure and with the weak-field identification of the temporal coefficient in place of an exact one, the
+  Schwarzschild form holds only to leading order in $r_s/r$, and the exterior
   geometry is exactly Schwarzschild under that closure, exterior homogeneity and an exact temporal identification
   with vanishing asymptotic potential, within the hypotheses of that analysis (continuum limit, asymptotic
   normalisation); these are sufficient conditions~\cite{Beau2026c}.
