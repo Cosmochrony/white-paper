@@ -354,16 +354,16 @@ B.6 and the gravitation item of this README also state that it is not derived, a
 equilibrium requirement of the projection is not established. Section 8.14 states that large-scale gravitational
 behavior is not derived, and Appendix B.6 that the Lorentzian continuation is open. Sections 7.5 and 13.1 state that
 the leading-order Schwarzschild exterior depends on the supplied closure as well as on the weak-field identification
-of the temporal coefficient, and Section 13.1 lists the sufficient conditions under which it is exact (exterior
-homogeneity and an exact temporal identification, with vanishing asymptotic potential, within the hypotheses of the
-bounded-capacity analysis); Section 7.5 no longer reads as if the weak-field identification alone sufficed. Sections 2
-and 7.12 name the weak-field identification on which time dilation rests. Sections 7.12 and 12.3 and Appendix C.5
-state that luminal propagation of gravitational waves is established only for the massless branch of the posited
-kernel and for a non-zero coefficient $c_{\mathrm{EH}}$ of that kernel; Section 12.3 adds that this holds for the
-linearization about Minkowski spacetime, not near compact objects, and no longer states luminal propagation
-unconditionally. The open gravitational items of Section 13.14 now include a derivation of the stationarity condition
-and its equilibrium reading. The Section 7.3 paragraph is retitled "Einstein's Equations and the Lovelock
-Restriction". No result, proof or prediction is added or withdrawn.
+of the temporal coefficient, and Section 13.1 lists the sufficient conditions under which it is exact (the same
+closure, exterior homogeneity and an exact temporal identification, with vanishing asymptotic potential, within the
+hypotheses of the bounded-capacity analysis); Section 7.5 no longer reads as if the weak-field identification alone
+sufficed for the leading-order form. Sections 2 and 7.12 name the weak-field identification on which time dilation
+rests. Sections 7.12 and 12.3 and Appendix C.5 state that luminal propagation of gravitational waves is established
+only for the massless branch of the posited kernel and for a non-zero coefficient $c_{\mathrm{EH}}$ of that kernel;
+Section 12.3 adds that this holds for the linearization about Minkowski spacetime, not near compact objects, and no
+longer states luminal propagation unconditionally. The open gravitational items of Section 13.14 now include a
+derivation of the stationarity condition and its equilibrium reading. The Section 7.3 paragraph is retitled
+"Einstein's Equations and the Lovelock Restriction". No result, proof or prediction is added or withdrawn.
 
 <!-- claimnode wp.readme.release-327 | kind=summary; asserts=conditional; statement=release note of 3.27: GR-recovery
 statements bounded by Sections 7.3, 7.4 and 8.6; summarises=wp.s13.relation-gr, wp.appC.deflection, wp.grav.gw-tensor,
