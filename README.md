@@ -330,6 +330,11 @@ or potential extensions.
 
 ## Current version
 
+Version 3.29 aligns Sections 6.5 to 6.9 and Appendices B and D with SpectralCapacity 3.0: no maximality of $2I$
+among finite groups is claimed; the $d=24$ comparisons are stated for the order-ten generating set, with the
+normalised reversal above $\alpha^\ast\approx 0.02542$; and isotropy of the second-moment tensor is attributed to
+generating sets, not to groups.
+
 <!-- claimnode wp.readme.release-328 | kind=summary; asserts=conditional; statement=release note of 3.28: the
 listed summaries state the Einstein equations if stationarity is imposed; luminal speed for the massless branch;
 summarises=wp.s13.relation-gr, wp.grav.einstein-sector, wp.grav.gw-tensor, wp.appC.gw-luminal, wp.s12.gw-speed,
