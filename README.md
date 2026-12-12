@@ -202,8 +202,8 @@ Instead:
 - violations of Bell inequalities are read without invoking superluminal influence or dynamical nonlocality;
   they do not follow from non-injective projection alone, which neither implies nor bounds them (BellNoGo)
 - the wavefunction is an effective descriptor, not an ontological object
-- chirality and CP asymmetry arise as structural consequences of
-  non-injective projection
+- chirality and CP asymmetry require physical symmetry actions and a rate-selection mechanism;
+  neither follows from non-injective projection alone
 
 Classical behavior is recovered when the effective projection becomes
 approximately injective.

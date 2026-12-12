@@ -93,22 +93,16 @@
 
     \begin{remark}[Winding conjugation and the spectral pair structure]
       \label{rem:winding-conjugation}
-      Charge conjugation corresponds to the reversal $w \mapsto -w$ of the
-      winding number.
-      In the discrete Weil realisation of $\mathrm{Heis}_3(\mathbb{Z}/q\mathbb{Z})$,
-      the conjugation identity $\rho_{q-c} = \overline{\rho_c}$ shows that
-      complex conjugation of the representation is realised by the map
-      $c \mapsto q - c$ on the central character.
-      In the present setting, the winding number is encoded in the phase of
-      the representation, so complex conjugation acts as orientation reversal
-      on phase windings, i.e.\ $w \mapsto -w$.
-      The pair $\{c,\, q-c\}$ is therefore precisely the discrete realisation of
-      the topological conjugate pair $\{w,\,-w\}$, and identifies the conjugate
-      Weil pair as the minimal spectral realisation of a topological charge class.
-      This identification is canonical: it follows from the representation
-      theory of the Heisenberg group and requires no additional hypothesis.
-      Its spectral consequences~--- in particular the doubling
-      $\delta_{\mathrm{pair}} = 2\delta_c$~--- are developed in~\cite{Beau2026a21,Beau2026k}.
+      Reversal $w\mapsto-w$ is defined for the oriented internal winding.
+      Its identification with physical charge conjugation is not derived.
+      On a supplied finite Heisenberg carrier, $\rho_{q-c}=\overline{\rho_c}$ is a
+      representation identity. It does not construct a map from integer winding classes to
+      central characters, much less an electromagnetic charge dictionary.
+      Finite phase sampling can identify windings differing by $q$; it does not recover the
+      full integer class. The pair $\{c,q-c\}$ therefore cannot be identified canonically
+      with $\{w,-w\}$ without additional data.
+      The spectral pair observables of~\cite{Beau2026a21} retain their own definitions and hypotheses;
+      no topological or physical identification follows from this remark.
     \end{remark}
 
     The standard Dirac argument derives charge quantisation from the existence of
@@ -192,65 +186,37 @@
 
     The winding number $w \in \mathbb{Z}$ carries a sign determined by the
     orientation of the fiber phase.
-    In a parity-symmetric theory, configurations with $w$ and $-w$ would be
-    related by a mirror transformation and have equal dynamical weight.
-    In Cosmochrony, the projection $\Pi : \chi \to \chi_{\mathrm{eff}}$ is
-    non-injective, and this non-injectivity can be chiral.
+    A reversal of this internal label is not automatically a spatial parity or CP transformation.
+    Physical C, P and CP require actions on effective fields and spacetime, not supplied by the sign alone.
 
     \begin{definition}[Projective chirality]
       \label{def:projective-chirality}
-      A projection is \emph{projectively chiral} if the effective
-      stabilisation rates satisfy
-      \begin{equation}
-        \Gamma(Q) \neq \Gamma(-Q),
-      \end{equation}
-      where $\Gamma(Q)$ is the effective stabilisation rate for configurations
-      of topological charge~$Q$, and $-Q$ denotes the charge-conjugate
-      configuration.
+      For a supplied effective rate assignment, call the assignment projectively chiral if
+      \[
+        \Gamma(Q)\neq\Gamma(-Q),
+      \]
+      where $-Q$ is the stipulated reversal of the signed configuration label.
     \end{definition}
+    The definition supplies no rate-selection mechanism.
+    A non-injective map such as $(y,s)\mapsto y$ on $Y\times\{+,-\}$ permits equal rates;
+    non-injectivity alone does not force the inequality.
 
-    When the projection is chiral, parity is violated: mirror-related
-    configurations are not equally admissible.
-    Two structural mechanisms within the framework produce chirality selection.
+    \paragraph{Spinorial comparison.}
+      The scoped modal windows of~\cite{Beau2026a1} do not select a physical chiral current.
+      On $2I$, spin $1/2$ and spin $3/2$ share eigenvalue 18.
+      The central element $-I\in SU(2)$ acts identically on the two Lorentz Weyl sectors;
+      their rotation actions agree and their boost actions differ.
+      The spinorial double-cover sign therefore does not distinguish left from right chirality.
 
-    \paragraph{Spinorial selection.}
-      The spectral admissibility programme compares conditional effective-amplitude windows
-      for specified sectors and generating sets (Section~\ref{sec:spectral-admissibility}
-      and~\cite{Beau2026a1}).
-      These comparisons do not establish physical spinorial selection from the rate bound.
-      For the $2I$ example, spin~$1/2$ and spin~$3/2$ share the same eigenvalue~18.
-      Spinorial representations carry an intrinsic handedness through the
-      double-cover structure $SU(2) \to SO(3)$: the central $\mathbb{Z}_2$
-      retained by binary covers is precisely the element that distinguishes
-      left- and right-handed spinors.
-
-    \paragraph{Non-injective projection.}
-      The non-injectivity of the projection creates a fiber degeneracy:
-      multiple $\chi$-configurations map to the same effective state.
-      The orientation of the winding within this fiber is not preserved by a
-      generic projection, so parity invariance is not automatic.
-      A chiral projection selects one orientation over its conjugate, producing
-      $\Gamma(Q) \neq \Gamma(-Q)$ without any explicit parity-breaking term at
-      the substrate level.
-
-      The maximal parity violation observed in weak interactions (polarised beta
-      decay of ${}^{60}\mathrm{Co}$) can be interpreted as the manifestation of a
-      maximally chiral projection in the $SU(2)$ sector of~$\Pi$.
-      Three levels of status should be distinguished.
-      At the \emph{structural} level, the non-injectivity of~$\Pi$ makes
-      $\Gamma(Q) \neq \Gamma(-Q)$ possible without explicit parity breaking
-      in the underlying admissibility structure: this is established by
-      Definition~\ref{def:projective-chirality}.
-      At the \emph{mechanistic} level, the window comparisons of
-      Chapter~\ref{sec:spectral-admissibility} provide no filter retaining a single chirality sector:
-      that selection requires a further mechanism, not supplied by the rate bound or its modal envelope.
-      At the \emph{quantitative} level, $\Gamma(Q)$ is not yet expressed as a
-      calculable observable of the spectral programme (e.g.\ via
-      $\delta_{\mathrm{pair}}$ or $\sigma_{\mathrm{pair}}$ of the O-series);
-      the derivation of the full $V{-}A$ structure from the admissibility filter
-      remains open.
-      The relation between projective chirality and CP asymmetry is further
-      developed in Appendix~\ref{subsec:cp-asymmetry-and-chiral-selection}.
+    \paragraph{Physical identification and open mechanism.}
+      A model may supply asymmetric rates, but the occurrence of such a bias, its physical P/CP
+      interpretation and maximal weak $V{-}A$ selection are separate open claims.
+      The modal comparisons supply none of the required physical symmetry action, rate law,
+      Lorentz spinor identification or weak-current assignment.
+      An interpretation in terms of projective chirality may be explored conditionally;
+      it is not established by Definition~\ref{def:projective-chirality}.
+      Appendix~\ref{subsec:cp-asymmetry-and-chiral-selection} uses an assumed bias in its physical
+      discussion; the definition does not derive that input or a CP-odd observable.
 
   \subsubsection*{Unified topological picture}
     \label{sec:topological-summary}
@@ -268,7 +234,7 @@
         \hline
         $\pi_1(S^1) \cong \mathbb{Z}$   & Integer winding (charge reading open) & Fixed fiber or trivialising domain \\
         $\pi_2(S^2_{\mathrm{adm}}) = 0$ & None derived (monopoles open) & Chosen domain of base \\
-        Orientation of $\pi_1$          & Parity violation      & Projective chirality           \\
+        Orientation of $\pi_1$          & Physical P/CP reading open & Defined rate asymmetry           \\
         \hline
       \end{tabular}
       \caption{Topological invariants of the canonical admissible configuration model
@@ -277,7 +243,7 @@
       trivialising domain, and its reading as electric charge is not derived; the second is proved for the chosen
       domain of the base, without a derived physical consequence; their extension
       to~$\mathcal{C}_{\mathrm{eff}}$ is open.
-      The third row is established at the framework level as a structural mechanism.
+      The third row is a definition with an open physical action and rate-selection mechanism.
       See~\cite{Beau2026k} for the complete treatment.}
       \label{tab:topological-invariants}
     \end{table}

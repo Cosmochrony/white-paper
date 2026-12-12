@@ -4,5 +4,5 @@
   "main_tex": "tex/Cosmochrony.tex",
   "zenodo_id": 17957509,
   "doi": "10.5281/zenodo.17957509",
-  "notes": "Version 3.29 aligns Sections 6.5 to 6.9 and Appendices B and D with SpectralCapacity 3.0: no maximality of 2I among finite groups is claimed; the d = 24 comparisons are stated for the order-ten generating set, with the normalised reversal above alpha* (about 0.02542); and isotropy of the second-moment tensor is attributed to generating sets, not to groups."
+  "notes": "Version 3.30 distinguishes defined internal rate asymmetry from physical C/P/CP actions, removes the central SU(2) sign as a chirality selector, and leaves the finite-character/winding dictionary open. The scalar-gradient electrodynamics argument is withdrawn: its transverse field is itself a gradient under the stated regularity conditions. Soliton charge readings are qualified. Direct superconductivity consumers now distinguish SI volume density n_s from two-dimensional energy stiffness Upsilon, with BKT using Upsilon_R; existing SI London algebra is unchanged. The separate mixing/Jarlskog and capacity-budget constructions, and scoped interpretive charge sentences C11-10/11, are untouched."
 }
