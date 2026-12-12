@@ -1,20 +1,22 @@
 \subsection{Evolution of the Hubble Parameter and the Hubble Tension}
   \label{app:hubble_tension}
 
+  Throughout this appendix $\chi$ is a length and $\nabla\chi$ is dimensionless, and the gradient bound is written
+  $|\nabla\chi| \le c$ in units with $c = 1$ (Appendix~\ref{subsec:fundamental-quantities}); where $c$ appears, it is
+  restored explicitly.
   At the homogeneous background level, $a(t) \propto \chi(t)$ and
   $H(t) = \dot{\chi}/\chi$.
   In the idealized limit $\dot{\chi} = c$, one obtains
   $H(t) = c/\chi(t)$.
 
-  \paragraph{Illustrative $H(z)$ profile.}
-    Using $1+z = \chi(t_0)/\chi(t)$, the simplest background closure gives
+  \paragraph{Background $H(z)$ in the idealized limit.}
+    Using $1+z = \chi(t_0)/\chi(t)$ and $\dot\chi = c$, with $H_0 \equiv H(t_0) = c/\chi(t_0)$, one has the identity
     \begin{equation}
-      H_{\chi}(z)
-      = H_0\,(1+z)\,\sqrt{1-\Omega_{\chi}}
-      \quad(\text{illustrative}),
+      H(z)
+      = H_0\,(1+z),
       \label{eq:Hz_cosmochrony_illustrative}
     \end{equation}
-    to be compared with
+    the coasting form, which is not compared quantitatively here with
     \begin{equation}
       H_{\Lambda\mathrm{CDM}}(z)
       = H_0
@@ -23,58 +25,40 @@
       + \Omega_\Lambda}.
       \label{eq:Hz_LCDM}
     \end{equation}
+    The capacity budget below modifies the rate only under additional hypotheses, and no evolution law for its
+    parameter is supplied, so no $H(z)$ profile beyond Eq.~\eqref{eq:Hz_cosmochrony_illustrative} is predicted.
 
-    \begin{figure}[t]
-      \centering
-      \begin{tikzpicture}
-        \begin{axis}[
-          width=0.92\linewidth,
-        height=0.48\linewidth,
-        xlabel={$z$},
-        ylabel={$H(z)$
-        [km\,s$^{-1}$\,Mpc$^{-1}$]},
-        xmin=0, xmax=3.0,
-        ymin=60, ymax=260,
-        legend pos=north west,
-        grid=both, samples=200, domain=0:3]
-          \addplot+[thick]
-            {70*sqrt(0.3*(1+x)^3 + 0.7)};
-          \addlegendentry{$\Lambda$CDM}
-          \addplot[name path=chiLow, draw=none]
-          {67*(1+x)*sqrt(1-0.35)};
-          \addplot[name path=chiHigh, draw=none]
-          {73*(1+x)*sqrt(1-0.25)};
-          \addplot[fill opacity=0.25]
-          fill between[of=chiLow and chiHigh];
-          \addlegendentry{Cosmochrony band}
-          \addplot+[thick, dashed]
-            {70*(1+x)*sqrt(1-0.30)};
-          \addlegendentry{Cosmochrony central}
-        \end{axis}
-      \end{tikzpicture}
-      \caption{Illustrative comparison of $H(z)$.
-      The Cosmochrony band uses
-        $H_\chi = H_0(1+z)\sqrt{1-\Omega_\chi}$ with
-        $(H_0,\Omega_\chi)$ variations.}
-      \label{fig:Hz_comparison}
-    \end{figure}
 
-  \paragraph{Projective capacity budget.}
-    The dimensionless parameter
+  \paragraph{Projective capacity budget (hypotheses).}
+    Define the dimensionless parameter
     \begin{equation}
       \Omega_\chi \equiv \langle \beta^2 \rangle,
       \quad
       \beta \equiv \frac{|\nabla \chi|}{c},
       \label{eq:chi-projective-budget}
     \end{equation}
-    measures the fraction of admissible projective capacity stored in spatial
-    gradients.
-    The effective global expansion rate is then
+    where $\beta = |\nabla\chi|$ in the convention $c = 1$ above.
+    Its reading as the fraction of admissible projective capacity stored in spatial gradients is an interpretation.
+    Two additional hypotheses, not supplied by the gradient bound, are needed to obtain an expansion rate from it.
+    \begin{itemize}
+      \item[(H-sat)] \emph{Saturated quadratic rate budget.}
+      Locally, $\dot\chi^2 + c^2\beta^2 = c^2$: the bound is saturated and shared quadratically between the ordering
+      rate and the gradients.
+      The gradient bound is an inequality and implies neither the equality nor the quadratic sharing.
+      \item[(H-avg)] \emph{Mean-field averaging.}
+      The global rate is obtained by replacing $\langle\sqrt{1-\beta^2}\,\rangle$ by $\sqrt{1-\langle\beta^2\rangle}$.
+      This does not follow from (H-sat): for a positive normalised averaging measure, concavity gives
+      $\langle\sqrt{1-\beta^2}\,\rangle \le \sqrt{1-\langle\beta^2\rangle}$, with equality only when $\beta^2$ is
+      constant, and the averaging measure is not specified.
+    \end{itemize}
+    Under (H-sat) and (H-avg), the effective global expansion rate is
     $\bar{H} = (c/\chi)\sqrt{1 - \Omega_\chi}$.
+    It equals the observed present rate only if $H_0$ is defined as $\bar H(t_0)$, not as $c/\chi(t_0)$.
 
   \paragraph{Local expansion and the Hubble tension.}
-    For a region with density contrast~$\delta$, a minimal mean-field
-    closure gives
+    For a region with density contrast~$\delta$, a further postulated mean-field
+    closure, $\Omega_\chi \to \Omega_\chi(1+\delta)$ locally, gives, for $\Omega_\chi < 1$ and
+    $\Omega_\chi(1+\delta) \le 1$,
     \begin{equation}
       H_{\mathrm{loc}}
       = \bar{H}
@@ -84,12 +68,13 @@
       }.
       \label{eq:hubble_local}
     \end{equation}
-    For $\Omega_\chi \approx 0.3$ and a KBC-void underdensity
-    $\delta \approx -0.4$, one finds
-    $H_{\mathrm{loc}}/\bar{H} \approx 1.08$, comparable to the observed
-    tension.
-    Structural consistency imposes
-    $\Delta H / H \in [3.5\%,\,9.5\%]$ at $z \sim 1$.
+    For the illustrative choice $\Omega_\chi = 0.3$ and a KBC-void underdensity
+    $\delta = -0.4$, Eq.~\eqref{eq:hubble_local} gives
+    $H_{\mathrm{loc}}/\bar{H} = \sqrt{0.82/0.7} \approx 1.08$, of the size of the observed tension.
+    This is an illustration under (H-sat), (H-avg) and the local closure, not a prediction: $\Omega_\chi$ is not
+    determined, and the value $0.3$ is a choice distinct from the value $0.7$ used illustratively in
+    Section~\ref{sec:relax-cascade-lambda}; no single determination produces both.
+    No interval for $\Delta H/H$ at intermediate redshift follows from these closures.
 
   \paragraph{Parameter degeneracies.}
     No relation between $K_0$, $\chi_c$ and the gravitational coupling is established in this paper;

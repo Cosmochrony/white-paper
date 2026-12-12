@@ -228,7 +228,6 @@ relaxation dynamics:
 
 The framework yields concrete, falsifiable predictions:
 
-- a ~5% enhancement of $H(z)$ at $z \sim 1$ relative to $\Lambda$CDM
 - environment-dependent deviations in kinematic inference in cosmic
   voids, testable with current surveys
 - a structural upper bound on the capacity exponent associated with the
@@ -329,6 +328,13 @@ Please open an issue to discuss conceptual points, technical details,
 or potential extensions.
 
 ## Current version
+
+Version 3.31 (lot C10+C12) states the cosmological capacity budget of Appendix C.3 as a hypothesis: a saturated
+quadratic rate budget and a separate mean-field averaging closure, in the stated convention $c = 1$ with $\chi$ a
+length. It withdraws the $H(z)$ band, the $\Delta H/H$ interval, the schematic $H(z)$ enhancement presented as a
+prediction, the "no fine-tuning" and coincidence-resolution claims, and the mass/charge budget equation of Section
+4.7. The non-relativistic Hamiltonian of Appendix B.13 now rests on a supplied gap; the per-mode amplitude bound and
+the operator-metric correspondence are stated as hypotheses.
 
 Version 3.29 aligns Sections 6.5 to 6.9 and Appendices B and D with SpectralCapacity 3.0: no maximality of $2I$
 among finite groups is claimed; the $d=24$ comparisons are stated for the order-ten generating set, with the

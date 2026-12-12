@@ -28,7 +28,7 @@
   The normalization of $K_0$ and $\chi_c$ is not fixed in this paper
   (Appendix~\ref{subsec:fundamental-quantities}).
 
-  \subsubsection*{Dynamical $\Lambda_{\mathrm{eff}}$ from Residual Projective Capacity}
+  \subsubsection*{An Effective $\Lambda$ Ansatz from Residual Projective Capacity}
     \label{sec:relax-cascade-lambda}
 
     \paragraph{Definition of residual projective capacity.}
@@ -37,18 +37,17 @@
       At the global cosmological level, the outstanding projective capacity
       of $\chi$ at cosmic time $t$ is the quantity that remains to be
       exhausted before the cascade reaches an asymptotically saturated state.
-      We define it as a dimensionless fractional quantity $\Omega_\chi(t)$
-      already introduced in Eq.~\eqref{eq:chi-projective-budget}:
+      It is identified, as an interpretation, with the dimensionless fractional quantity $\Omega_\chi(t)$
+      already introduced in Eq.~\eqref{eq:chi-projective-budget} (convention $c = 1$, $\chi$ a length):
     \begin{equation}
       \label{eq:rc-omega}
       \Omega_\chi(t) \;\equiv\; \langle \beta^2 \rangle,
       \qquad
       \beta \;\equiv\; \frac{|\nabla\chi|}{c},
       \end{equation}
-      which measures the fraction of projective capacity stored in active
-      spatial gradients.
-      The effective cosmological density associated with residual large-scale
-      projective capacity (\ref{subsec:constants-and-emergent-limits}) is then
+      read as the fraction of projective capacity stored in active spatial gradients.
+      We consider the ansatz that the effective cosmological density associated with residual large-scale
+      projective capacity (\ref{subsec:constants-and-emergent-limits}) is
     \begin{equation}
       \label{eq:rc-rho-lambda}
       \rho_{\Lambda}(t)
@@ -59,12 +58,10 @@
       $\rho_c = 3H^2/(8\pi G)$ (natural units with $c=1$ at the effective
       spacetime level; factors of $c$ are restored in numerical estimates
       below).
-      In the homogeneous background limit where $\Omega_\chi$ is nearly
-      constant, Eq.~\eqref{eq:rc-rho-lambda} reproduces the Friedmann
-      closure condition up to an $O(\Omega_\chi)$ correction, consistently
-      with Appendix~C.3, Eq.~(169).
+      This is a definition, not a derivation: it makes $\rho_\Lambda$ the fraction $\Omega_\chi$ of the critical
+      density.
 
-    \paragraph{Derivation of $\rho_\Lambda \propto H^2$.}
+    \paragraph{$\rho_\Lambda \propto H^2$ for constant $\Omega_\chi$.}
       From the linear background closure $\chi(t) = \chi_0 + ct$ (Eq.~(66))
       and the definition $H(t) = \dot\chi/\chi$ (Eq.~(67)):
     \begin{equation}
@@ -74,8 +71,7 @@
       \end{equation}
       so $H \propto t^{-1}$ holds in the late-time relaxation-dominated
       regime.
-      Since $\rho_\Lambda \propto \Omega_\chi H^2$ and $\Omega_\chi$ varies
-      slowly (Appendix~C.3), one obtains directly
+      If $\Omega_\chi$ is constant (no evolution law for it is supplied), the definition gives
     \begin{equation}
       \label{eq:rc-rho-H2}
       \rho_\Lambda(t)
@@ -92,8 +88,9 @@
       \;\approx\;
       \Omega_\chi(t_0)\times 9 \times 10^{-27}~\mathrm{kg\,m^{-3}},
       \end{equation}
-      in agreement with the observed dark energy density for
-      $\Omega_\chi(t_0) \sim 0.7$, without any fine-tuning.
+      which matches the observed dark-energy density for the illustrative choice $\Omega_\chi(t_0) \sim 0.7$.
+      Since $\Omega_\chi(t_0)$ is not determined, this value is chosen, not predicted; it is distinct from the
+      illustrative value $0.3$ of Appendix~\ref{app:hubble_tension}, and no single determination produces both.
 
     \paragraph{Equation of state $w \neq -1$.}
       With $\Omega_\chi$ treated as a slowly varying function of the scale
@@ -105,7 +102,7 @@
       \;=\; \frac{\mathrm{d}\ln\Omega_\chi}{\mathrm{d}\ln a}\,H
       \;+\; 2\frac{\dot H}{H}.
       \end{equation}
-      Substituting into the continuity equation
+      If this component is separately conserved, substituting into the continuity equation
       $\dot\rho_\Lambda + 3H(1+w_\chi)\rho_\Lambda = 0$ yields
     \begin{equation}
       \label{eq:rc-w}
@@ -113,14 +110,14 @@
       \;=\; -1 + \frac{2(1+q)}{3}
       \;-\; \frac{1}{3}\frac{\mathrm{d}\ln\Omega_\chi}{\mathrm{d}\ln a},
       \end{equation}
-      where $q = -\ddot{a}/(aH^2)$ is the deceleration parameter of the
-      \emph{same} self-consistent background, and all three terms are
-      dynamical outputs of the framework.
+      where $q = -\ddot{a}/(aH^2)$ is the deceleration parameter of the same background.
+      The identity holds conditionally on the definition Eq.~\eqref{eq:rc-rho-lambda} and on separate conservation;
+      no evolution law for $\Omega_\chi$ or $q$ is supplied here.
 
       Two remarks are essential.
       First, the correction term $-\tfrac{1}{3}\,\mathrm{d}\ln\Omega_\chi/\mathrm{d}\ln a$
-      is not a free parameter: $\Omega_\chi(a) = \langle\beta^2\rangle$
-      (Eq.~\eqref{eq:rc-omega}) is determined by the relaxation dynamics.
+      would be fixed by an evolution law for $\Omega_\chi(a) = \langle\beta^2\rangle$
+      (Eq.~\eqref{eq:rc-omega}), which is not constructed; until then it is undetermined.
       Its contribution can have either sign.
       If $\Omega_\chi$ decreases as $\Omega_\chi \propto a^{-\delta}$ with
       $\delta > 0$, then
@@ -134,22 +131,19 @@
       directly in Eq.~\eqref{eq:rc-w} would be circular: that value of $q$
       is reconstructed assuming a dark energy component with $w = -1$,
       whereas the present model changes the background equations.
-      The proper observational confrontation is therefore not through a
-      single effective $w$, but through the predicted $H(z)$ profile
-      (Appendix~C.3, Eq.~(166)), which can be compared directly to
-      BAO and supernova data without assuming a fixed equation of state.
-      The framework's prediction of a mild $H(z)$ enhancement at
-      $0.1 \lesssim z \lesssim 10$ relative to $\Lambda$CDM
-      (Section~\ref{sec:spectral-stability}) is the appropriate discriminating observable.
+      An observational confrontation would therefore go through an $H(z)$ profile rather than a
+      single effective $w$.
+      No profile beyond the idealized coasting form of Appendix~\ref{app:hubble_tension} is predicted, and no
+      $H(z)$ enhancement relative to $\Lambda$CDM follows from the ansatz above.
 
-    \paragraph{Resolution of the coincidence problem.}
+    \paragraph{The coincidence problem.}
       In the standard $\Lambda$CDM framework, the coincidence between
       $\rho_\Lambda$ and the matter density $\rho_m$ today is accidental.
-      Here, both $\rho_\Lambda \propto H^2$ and $\rho_m \propto H^2$, so their ratio
-      $\rho_\Lambda / \rho_m \sim \Omega_\chi$ remains of order unity
-      throughout the cascade-dominated epoch.
-      The coincidence is therefore a structural consequence of the single
-      projective cascade driving both matter inertia and residual vacuum energy.
+      Under the definition Eq.~\eqref{eq:rc-rho-lambda}, $\rho_\Lambda/\rho_c = \Omega_\chi$, and in a flat
+      background $\rho_m/\rho_c = \Omega_m$, so $\rho_\Lambda/\rho_m = \Omega_\chi/\Omega_m$.
+      This ratio stays of order unity only as long as both fractions do, which is not shown without an evolution law
+      for $\Omega_\chi$.
+      The coincidence problem is therefore restated, not resolved.
 
   \subsubsection*{Discrete Projective Cascade and the Energy Hierarchy}
     \label{sec:relax-cascade-hier}
@@ -179,9 +173,9 @@
       \end{equation}
       measures the outstanding relaxation capacity at the microscopic level.
       Each relaxation step $n \to n+1$ corresponds to a monotone decrease of
-      $E_\chi$, with the macroscopic counterpart $\Omega_\chi = \langle\beta^2\rangle$
-      tracking the same quantity at the cosmological scale
-      (Eq.~\eqref{eq:rc-omega}).
+      $E_\chi$.
+      Reading $\Omega_\chi = \langle\beta^2\rangle$ (Eq.~\eqref{eq:rc-omega}) as its macroscopic counterpart at the
+      cosmological scale is an interpretation; no construction relates the two.
 
     \paragraph{Cascade law.}
       Let $E_n$ denote the effective energy available to the projected description at step $n$.
@@ -358,14 +352,14 @@
 
     \begin{table}[h]
       \centering
-      \caption{Summary of the four structural results derived in Section~\ref{sec:relax-cascade}.
-      Each result is a consequence of existing Cosmochrony equations; the normalization of $K_0$ and $\chi_c$ is open.}
+      \caption{Summary of the four relations of Section~\ref{sec:relax-cascade}.
+      Each is conditional on the inputs named in its row; the normalization of $K_0$ and $\chi_c$ is open.}
       \label{tab:rc-summary}
       \begin{tabular}{lll}
         \hline
         Result & Key relation & Anchoring equation \\
         \hline
-        $\Lambda_{\mathrm{eff}}$ dynamical, $w \neq -1$
+        $\Lambda_{\mathrm{eff}}$ ansatz (constant $\Omega_\chi$)
         & $\rho_\Lambda \propto H^2$
         & Eqs.~(67), \eqref{eq:chi-projective-budget}, \eqref{eq:rc-rho-lambda} \\
         Energy hierarchy $E_P/E_n \sim n$
