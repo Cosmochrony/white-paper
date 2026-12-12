@@ -14,8 +14,10 @@
         admissibility operator $\mathcal{R}$,
         \item[(H2)] a generally non-injective projection $\Pi : \Omega \to O$ with finite
         projective resolution $\varepsilon_\Pi > 0$,
-        \item[(H3)] a Born--Infeld admissibility bound: every mode satisfies
-        $A_n(\tau) \leq c_{\mathrm{BI}}/\sqrt{\lambda_n}$ at all $\tau$,
+        \item[(H3)] a per-mode amplitude admissibility bound: every mode satisfies
+        $A_n(\tau) \leq c_{\mathrm{BI}}/\sqrt{\lambda_n}$ at all $\tau$ (a hypothesis: it presupposes the oscillatory
+        sector of Appendix~\ref{app:schrodinger-hamiltonian}, Step~A, and is not a consequence of the capacity axiom
+        [A-cap] of~\cite{Beau2026c}, which bounds the per-node rate of the whole configuration),
         \item[(H4)] a quasi-stable background $\bar{\chi}$ with $\|\delta\chi\| \ll 1$
         and $A_n \ll A_n^{\max}$,
         \item[(H5)] a spectrally admissible projected sector: the low-lying modes of
@@ -58,8 +60,10 @@
           + O(\ell_\chi^2\,\Delta_g^2),
         \]
         where $\Delta_g$ is the Laplace--Beltrami operator of the emergent metric $g^{\mu\nu}$
-        defined by $\sigma_2(-\Delta_\chi)(x,k) = g^{\mu\nu}(x)\,k_\mu k_\nu$,
-        and $m_{\mathrm{eff}}$ is determined by the spectral gap of the mode family.
+        defined, under the continuum-limit hypothesis and with a chosen unit normalisation, by
+        $\sigma_2(-\Delta_\chi)(x,k) = g^{\mu\nu}(x)\,k_\mu k_\nu$,
+        and $m_{\mathrm{eff}}$ is the gap of a gapped dispersion supplied as an additional hypothesis
+        (Appendix~\ref{app:schrodinger-hamiltonian}, Step~C).
 
         \item[(C5)] \textbf{Structural status of unitarity.}
         Norm preservation on the projected-stable sector, and hence unitarity of the
@@ -102,10 +106,12 @@
       (C4) follows from the spectral identification in
       Appendix~B.\ref{app:schrodinger-hamiltonian}:
       $\omega_n^2 = \lambda_n$ at leading order in the assumed second-order oscillatory
-      model~\cite{Beau2026a1}, combined with the operator--metric correspondence
-      $\sigma_2(-\Delta_\chi)(x,k) = g^{\mu\nu}k_\mu k_\nu$~\cite{Beau2026c}, and the
-      non-relativistic expansion
-      $\hbar_{\mathrm{eff}}\sqrt{-\Delta_g}
+      model~\cite{Beau2026a1}, combined with the operator--metric correspondence, which~\cite{Beau2026c} gives as a
+      proportionality $g^{\mu\nu} \propto A^{\mu\nu}$ up to a choice of units under the continuum-limit hypothesis and
+      which is normalised here as $\sigma_2(-\Delta_\chi)(x,k) = g^{\mu\nu}k_\mu k_\nu$.
+      The resulting leading-order dispersion is gapless; the non-relativistic form additionally requires the gapped
+      dispersion supplied as a hypothesis in Step~C of that appendix, whose expansion is
+      $\hbar_{\mathrm{eff}}\omega
       \simeq m_{\mathrm{eff}}c^2 + \frac{-\hbar_{\mathrm{eff}}^2\Delta_g}{2m_{\mathrm{eff}}}$.
 
       (C5) is the logical converse of (C1): $\operatorname{Re}(\mu_n) = 0$ requires both
@@ -126,8 +132,9 @@
       The theorem makes explicit that two distinct regimes are involved.
       Conclusions~(C1)--(C3) require only~(H1)--(H5) and hold at the level of general
       projected effective dynamics.
-      Conclusion~(C4) requires the additional continuum-metric hypothesis implicit in
-      Step~B of Appendix~B.\ref{app:schrodinger-hamiltonian}.
+      Conclusion~(C4) requires two additional hypotheses, stated in
+      Steps~B and~C of Appendix~B.\ref{app:schrodinger-hamiltonian}: the continuum-metric hypothesis with its unit
+      normalisation, and a gapped dispersion that the gapless leading-order relation does not supply.
       The non-relativistic Hamiltonian $-\hbar^2\Delta_g/(2m)$ is therefore a further
       specialization, not the most general output of the theorem.
     \end{remark}
@@ -185,7 +192,7 @@
 
       Two independent structural constraints act on the eigenvalues.
 
-      \emph{Born--Infeld bound~(H3).}
+      \emph{Amplitude bound~(H3).}
       The amplitude bound $A_n(\tau) \leq c_{\mathrm{BI}}/\sqrt{\lambda_n}$ excludes
       $\operatorname{Re}(\mu_n) > 0$: a growing mode would eventually violate the
       admissibility envelope and exit the domain of validity of the linearized dynamics.
