@@ -58,9 +58,14 @@ $\chi$, the coexistence of projectively admissible contributions from
 the same fiber.
 This motivates, without forcing it, an additive, phase-sensitive, norm-preserving
 structure — a complex Hilbert space; the complex carriers are supplied and Hilbert structure is open.
-In the regime where the Born–Infeld bound keeps fluctuations subcritical
-and the background remains quasi-stable, a unique effective dynamics of
-Schrödinger type follows as a proved result.
+A modal Schrödinger-type evolution with a Hermitian effective Hamiltonian is proved conditionally
+(Appendix B.12): under finite projective resolution, a per-mode amplitude bound
+$A_n \le c_{\mathrm{BI}}/\sqrt{\lambda_n}$ taken as a hypothesis (it presupposes a second-order oscillatory
+sector and does not follow from the capacity axiom [A-cap]), a quasi-stable background and a spectrally
+admissible projected sector.
+The standard non-relativistic form $-\hbar_{\mathrm{eff}}^2\Delta_g/(2m_{\mathrm{eff}})$ further requires the
+continuum-limit hypothesis and a gapped dispersion supplied as an additional hypothesis: the leading-order
+dispersion is gapless.
 
 ### Spacetime is emergent
 
@@ -256,8 +261,8 @@ It **does** provide:
 
 - a Born–Infeld-like gradient density derived, up to normalization, from the admissibility constraint
 - a coherent and explicitly stated minimal ontology
-- proved emergence of Schrödinger dynamics under explicit structural
-  hypotheses
+- proved emergence of Schrödinger-type modal dynamics under explicit structural
+  hypotheses, the standard non-relativistic form additionally under a supplied gap
 - well-defined effective limits connecting to QM and the Standard Model structure, and a conditional connection to GR
   (the source-free Einstein equations, with a cosmological term, at leading local order if a stationarity condition is
   imposed, under matched coefficients and for a supplied Riemannian metric)
