@@ -79,9 +79,9 @@
 
   \subsubsection*{Scaling of the Critical Temperature}
 
-    To leading order, the phase stiffness scales as
+    The model adopts the zero-temperature energy-stiffness Ansatz
     \begin{equation}
-      \rho_s(0) \propto \delta J f(r_F),
+      \Upsilon(0) \propto \delta J f(r_F),
     \end{equation}
     where $\delta$ is the carrier concentration, $J$ the dominant
     frustration scale, and $f(r_F)$ a dimensionless function encoding
@@ -89,16 +89,17 @@
 
     In quasi-two-dimensional systems,
     \begin{equation}
-      k_B T_c \simeq \frac{\pi}{2} \rho_s(T_c^-),
+      k_B T_c \simeq \frac{\pi}{2} \Upsilon_R(T_c^-),
     \end{equation}
-    yielding
+    If the renormalized transition stiffness is additionally matched to
+    $\delta J f(r_F)$ with a common dimensionless proportionality factor, this gives the conditional scaling
     \begin{equation}
       T_c \sim \frac{\pi}{2k_B} \delta J f(r_F).
     \end{equation}
 
-    All quantities entering this relation are independently measurable
-    through spectroscopy, transport, and neutron scattering.
-    No free fitting parameter specific to superconductivity is introduced.
+    Spectroscopy, transport and neutron scattering can constrain the material inputs.
+    They do not by themselves establish the stiffness matching or its renormalization factor.
+    The thickness $d$ is specified independently and is not adjusted; no numerical parameter is recalibrated here.
 
   \subsubsection*{Falsifiability}
 
