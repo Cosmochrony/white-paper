@@ -60,7 +60,7 @@ This motivates, without forcing it, an additive, phase-sensitive, norm-preservin
 structure — a complex Hilbert space; the complex carriers are supplied and Hilbert structure is open.
 A modal Schrödinger-type evolution with a Hermitian effective Hamiltonian is proved conditionally
 (Appendix B.12): under a space of admissible relational configurations with a nonlinear admissibility
-operator, a non-injective projection with finite projective resolution, a per-mode amplitude bound
+operator, a generally non-injective projection with finite projective resolution, a per-mode amplitude bound
 $A_n \le c_{\mathrm{BI}}/\sqrt{\lambda_n}$ taken as a hypothesis (it presupposes a second-order oscillatory
 sector and does not follow from the capacity axiom [A-cap]), a quasi-stable background and a spectrally
 admissible projected sector.
