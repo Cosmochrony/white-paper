@@ -335,8 +335,8 @@ or potential extensions.
 
 ## Current version
 
-Version 3.32 calibrates the white paper's strong-gravity, cosmological and galactic statements and corrects five of
-them. Sections 7.8 and 7.9, Appendix A.5, Sections 7.12, 8.2 and 8.14, the conclusion and this README state the
+Version 3.32 calibrates the white paper's strong-gravity, cosmological and galactic statements and corrects those
+found to be false. Sections 7.8 and 7.9, Appendix A.5, Sections 7.12, 8.2 and 8.14, the conclusion and this README state the
 identification of the horizon with a loss of injectivity, deprojection, reprojection, Hawking thermality from
 reprojection and information preservation as proposals that are not established, as Section 7.5 already states; the
 line-width relation of Section 7.9 is a heuristic ansatz, and its unsourced packing-fraction value and detectability
