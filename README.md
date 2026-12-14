@@ -335,6 +335,30 @@ or potential extensions.
 
 ## Current version
 
+Version 3.32 calibrates the white paper's strong-gravity, cosmological and galactic statements and corrects five of
+them. Sections 7.8 and 7.9, Appendix A.5, Sections 7.12, 8.2 and 8.14, the conclusion and this README state the
+identification of the horizon with a loss of injectivity, deprojection, reprojection, Hawking thermality from
+reprojection and information preservation as proposals that are not established, as Section 7.5 already states; the
+line-width relation of Section 7.9 is a heuristic ansatz, and its unsourced packing-fraction value and detectability
+claims are withdrawn. Section 8.5 cites the projectability threshold where it is defined (Appendix D.4), which is a
+simulation diagnostic with two conditions, and states its spectral-gap form as a modelling choice; the Big Bang
+reading tied to it is not established. Section 12.2 is corrected: in the idealized coasting background the redshift
+drift vanishes identically, so no drift amplitude is predicted, and a measured non-zero drift would exclude that
+background. Section 12.3 states the gravitational-wave amplitude scaling as a postulated benchmark, and Section 12.13
+no longer calls it a predicted deviation. The abstract, the conclusion, Appendix A.6 and this README state the
+emergence of spacetime as a proposal, with the Lorentzian causal structure obtained only under the supplied hypotheses
+of Section 8.6. The galactic forms of Sections 3.7, 8.8, 8.13, 11.5 and 12.4 and of Appendices C.5 to C.8, D.3 and D.8
+are stated as phenomenological MOND-type proposals: the kinematic constraint gives no residual gradient around the
+background $\chi_0 = ct$ (Section 3.7 no longer attributes one to Appendix A.6); the toy susceptibility of Appendix
+C.6 has no deep-MOND limit, since that limit requires a different permittivity; the relation $a_0 \sim
+\lambda_c/\tau_\chi^2$ is withdrawn; the value of $\eta$ in Appendix D.8 is a phenomenological input; and the tension
+between a local threshold and a universal scale $a_0 \sim cH$ is stated. Appendix C.3 and Section 12.1 distinguish the
+idealized $H_0$ from the observed rate, Appendix C.3 states that its averaging closure also takes $c/\chi$ outside the
+average, Sections 8.4 and 12.6 state late-time acceleration and the evolution of $w(z)$ as not derived, Section 8.11
+no longer says that local $H_0$ correlations are predicted, and the comparison table of Appendix E lists the idealized
+$H(z)$ and drift. Section 8.5 is retitled and renames an exponent that collided with the density contrast. No proof is
+added.
+
 Version 3.31 states the cosmological capacity budget of Appendix C.3 as a hypothesis: a saturated
 quadratic rate budget and a separate mean-field averaging closure, in the stated convention $c = 1$ with $\chi$ a
 length. It withdraws the $H(z)$ band, the $\Delta H/H$ interval, the schematic $H(z)$ enhancement presented as a
