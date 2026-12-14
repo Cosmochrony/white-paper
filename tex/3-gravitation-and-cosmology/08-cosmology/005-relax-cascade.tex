@@ -149,8 +149,10 @@
     \label{sec:relax-cascade-hier}
 
     \paragraph{Discreteness of projection.}
-      The projectability threshold $\Theta_p$ (Appendix~\ref{subsec:chi_eff-validation}) defines the
-      minimal spectral gap above which a configuration of $\chi$ admits a stable geometric description.
+      The projectability threshold $\Theta_p$ is the simulation diagnostic of
+      Appendix~\ref{subsec:simulation-algorithms}; its spectral-gap condition is taken here as defining the
+      minimal spectral gap above which a configuration of $\chi$ admits a stable geometric description, a modelling
+      choice rather than a derived criterion.
       Each time the relaxation network crosses $\Theta_p$ from above, a new
       projectable regime opens: this is what we call a \emph{relaxation step} $n \to n+1$.
       The minimum action exchanged per step is bounded below by the projection granularity
@@ -309,13 +311,13 @@
       \end{equation}
       where $\lambda_2$ is the second eigenvalue of the weighted Laplacian
       $L_G$ of the projective admissibility network (Appendix~\ref{app:lowell_attenuation}).
-      The projectability threshold $\Theta_p$ defined in Appendix~\ref{subsec:chi_eff-validation} is
-      precisely the condition $\lambda_2 > \varepsilon_p$, so
-      $t_{\mathrm proj}$ is the first instant at which $\Theta_p$ is crossed.
-      Before $t_{\mathrm proj}$, spacetime, distance, and causal ordering are
-      undefined; the apparent singularity of standard cosmology reflects
-      only the breakdown of the geometric projection, not a physical
-      divergence of $\chi$.
+      The projectability threshold $\Theta_p$ of Appendix~\ref{subsec:simulation-algorithms} is a simulation
+      diagnostic with two conditions, a normalised spectral-gap condition and a topological-coherence condition.
+      Taking its spectral-gap part in the form $\lambda_2 > \varepsilon_p$ as the projection criterion is a
+      modelling choice; with that choice, $t_{\mathrm proj}$ is the first instant at which the criterion is met.
+      Before $t_{\mathrm proj}$, spacetime, distance, and causal ordering are then undefined, and the apparent
+      singularity of standard cosmology is read as the breakdown of the geometric projection rather than a physical
+      divergence of $\chi$; this reading is not established.
 
     \paragraph{Energy at first projection.}
       At $t_{\mathrm proj}$, the minimal action available per projectable

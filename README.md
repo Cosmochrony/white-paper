@@ -225,10 +225,10 @@ relaxation dynamics:
 - the Hubble tension may emerge from projective and relaxation effects
 - flat galactic rotation curves are reproduced from saturation of
   relaxation dynamics without invoking dark matter particles
-- horizon-like thresholds correspond to deprojection regimes where
-  effective spacetime descriptions lose validity
+- it is proposed, not established, that horizon-like thresholds correspond to
+  deprojection regimes where effective spacetime descriptions lose validity
 - black-hole behaviour is reinterpreted in terms of relaxation
-  saturation and reprojection dynamics
+  saturation and reprojection dynamics; no reprojection mechanism is derived
 
 ## Falsifiable Predictions
 
