@@ -7,7 +7,7 @@ This repository contains the source of the Cosmochrony white paper.
 from a Static Relational Substrate*
 
 Cosmochrony is a theoretical framework in which quantum structure,
-spacetime geometry, and matter emerge from the non-injective projection
+spacetime geometry, and matter are proposed to emerge from the non-injective projection
 of a single **static relational substrate**, denoted $\chi$, onto an
 observable space through a fixed map $\Pi$.
 
@@ -68,10 +68,10 @@ The standard non-relativistic form $-\hbar_{\mathrm{eff}}^2\Delta_g/(2m_{\mathrm
 continuum-limit hypothesis and a gapped dispersion supplied as an additional hypothesis: the leading-order
 dispersion is gapless.
 
-### Spacetime is emergent
+### Spacetime is proposed to be emergent
 
-Spacetime geometry arises as an effective continuum encoding of
-relational connectivity.
+Spacetime geometry is read as an effective continuum encoding of
+relational connectivity; the Lorentzian causal structure is obtained only under supplied hypotheses (Section 8.6).
 Non-injectivity is necessary for nontrivial vertical re-identification and,
 in the admissible principal-bundle setting, fiber holonomy or connection curvature.
 It does not by itself force a base metric or exclude gravity under injectivity.
@@ -280,7 +280,7 @@ The white paper is supported by a series of companion papers:
 | Key | Title |
 |-----|-------|
 | BornInfeld | Bounded relational capacity and its conditional continuum dynamics |
-| Gravity | Emergent spacetime geometry from bounded relational relaxation |
+| Gravity | Conditions for an infrared Einstein sector from spectral geometry |
 | Bell | Bell factorisation and non-injective effective descriptions (its sufficiency claim is false; see BellNoGo) |
 | BellNoGo | Non-injective observable maps do not explain Bell violations |
 | Spectral | Spectral admissibility and spinorial structure |
