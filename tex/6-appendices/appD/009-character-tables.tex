@@ -28,12 +28,14 @@
     \end{center}
 
     The generators $\{\pm i,\pm j,\pm k\}$ satisfy $\chi_{\rho_s}(s)=0$ and
-    $\chi_{\rho_k}(s)\in\{0,\pm 1\}$ for $k=2,3,4$: the neutrality condition holds in
-    the spinorial sector.
-    In the abelian sectors $\rho_2,\rho_3,\rho_4$, the generators satisfy
-    $\chi_{\rho_k}(\pm s)\in\{0,\pm 1\}$; the Laplacian eigenvalues in those sectors
-    are $\lambda_{\rho_k}=|S|\cdot(1-0)=6\cdot 1=8$ (averaging over generators
-    with $\chi=\pm 1$ gives net zero, so $\lambda_{\rho_k}=8$).
+    $\chi_{\rho_k}(s)\in\{\pm 1\}$ for $k=2,3,4$: the neutrality condition holds in
+    the spinorial sector, where $\lambda_{\rho_s}=|S|-\tfrac12\sum_{s\in S}\chi_{\rho_s}(s)=6-0=6$.
+    In each abelian sector $\rho_2,\rho_3,\rho_4$, one pair of generators has character $+1$
+    and the other two pairs have character $-1$ (for $\rho_2$: $\chi(\pm i)=1$,
+    $\chi(\pm j)=\chi(\pm k)=-1$), so $\sum_{s\in S}\chi_{\rho_k}(s)=2-4=-2$ and
+    $\lambda_{\rho_k}=|S|-\sum_{s\in S}\chi_{\rho_k}(s)=6+2=8$.
+    The generator sum does not vanish in these sectors; these are the values tabulated in
+    Section~\ref{subsec:admissibility-envelope-by-sector}.
 
   \paragraph{Binary icosahedral group $2I$.}
     $|2I|=120$; it has nine conjugacy classes and nine irreducible representations of
