@@ -335,6 +335,13 @@ or potential extensions.
 
 ## Current version
 
+Version 3.33 corrects two derivations. Appendix D.9 corrects the derivation of the Laplacian eigenvalues of the
+abelian sectors of $Q_8$: their characters on the generators are $\pm 1$, never $0$, and the generator sum is $-2$, not
+zero, so the eigenvalue $8$ follows from $6+2$; the eigenvalues $8$ and $6$ tabulated in Appendix D.10 are unchanged.
+Appendix B.14 corrects the homogeneous soliton solution: it exists for $\kappa>0$ only when $g<0$ and $\omega<0$, its
+width is $\sqrt{\kappa/|\omega|}$, not $\sqrt{2\kappa/|\omega|}$, and its amplitude $\sqrt{2|\omega|/|g|}$ is now
+stated; the width does not depend on $g$. No other statement changes.
+
 Version 3.32 calibrates the white paper's strong-gravity, cosmological and galactic statements and corrects those
 found to be false. Sections 7.8 and 7.9, Appendix A.5, Sections 7.12, 8.2 and 8.14, the conclusion and this README
 state the identification of the horizon with a loss of injectivity, deprojection, reprojection, Hawking thermality
