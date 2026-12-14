@@ -223,8 +223,8 @@ relaxation dynamics:
 - apparent acceleration arises as a cumulative relaxation effect,
   without dark energy as a fundamental input
 - the Hubble tension may emerge from projective and relaxation effects
-- flat galactic rotation curves are reproduced from saturation of
-  relaxation dynamics without invoking dark matter particles
+- flat galactic rotation curves are fitted by a MOND-type phenomenological form proposed to arise from
+  saturation of relaxation dynamics, without invoking dark matter particles; that origin is not derived
 - it is proposed, not established, that horizon-like thresholds correspond to
   deprojection regimes where effective spacetime descriptions lose validity
 - black-hole behaviour is reinterpreted in terms of relaxation
