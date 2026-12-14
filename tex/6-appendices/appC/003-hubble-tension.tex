@@ -47,14 +47,18 @@
       rate and the gradients.
       The gradient bound is an inequality and implies neither the equality nor the quadratic sharing.
       \item[(H-avg)] \emph{Mean-field averaging.}
-      The global rate is obtained by replacing $\langle\sqrt{1-\beta^2}\,\rangle$ by $\sqrt{1-\langle\beta^2\rangle}$.
+      The global rate is obtained by replacing $\langle\sqrt{1-\beta^2}\,\rangle$ by $\sqrt{1-\langle\beta^2\rangle}$,
+      and by taking the prefactor $c/\chi$ outside the average.
       This does not follow from (H-sat): for a positive normalised averaging measure, concavity gives
       $\langle\sqrt{1-\beta^2}\,\rangle \le \sqrt{1-\langle\beta^2\rangle}$, with equality only when $\beta^2$ is
       constant, and the averaging measure is not specified.
     \end{itemize}
     Under (H-sat) and (H-avg), the effective global expansion rate is
     $\bar{H} = (c/\chi)\sqrt{1 - \Omega_\chi}$.
-    It equals the observed present rate only if $H_0$ is defined as $\bar H(t_0)$, not as $c/\chi(t_0)$.
+    Under (H-sat), the idealized limit $\dot\chi = c$ of Eq.~\eqref{eq:Hz_cosmochrony_illustrative} is
+    $\Omega_\chi = 0$; for $\Omega_\chi > 0$ the observed present rate is
+    $\bar H(t_0) = (c/\chi(t_0))\sqrt{1-\Omega_\chi}$, not the $H_0$ of
+    Eq.~\eqref{eq:Hz_cosmochrony_illustrative}.
 
   \paragraph{Local expansion and the Hubble tension.}
     For a region with density contrast~$\delta$, a further postulated mean-field
