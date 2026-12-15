@@ -4,5 +4,5 @@
   "main_tex": "tex/Cosmochrony.tex",
   "zenodo_id": 17957509,
   "doi": "10.5281/zenodo.17957509",
-  "notes": "Version 3.33 corrects two derivations. Appendix D.9 corrects the derivation of the Laplacian eigenvalues of the abelian sectors of Q_8: their characters on the generators are +1 or -1, never 0, and the generator sum is -2, not zero, so the eigenvalue 8 follows from 6 + 2; the eigenvalues 8 and 6 tabulated in Appendix D.10 are unchanged. Appendix B.14 corrects the homogeneous soliton solution: it exists for kappa > 0 only when g < 0 and omega < 0, its width is sqrt(kappa/|omega|), not sqrt(2 kappa/|omega|), and its amplitude sqrt(2|omega|/|g|) is now stated; the width does not depend on g. No other statement changes."
+  "notes": "Version 3.34 follows the Superconductivity 1.2 correction in Section 12.11. The nickelate gap-symmetry prediction is restricted to infinite-layer compounds; for the samples examined, its nodeless clause is in tension with some penetration-depth and terahertz observations, which do not discriminate it from d-wave pairing, and this is not a validation. The frustration ratio r_F has no measured value, so the critical-temperature scaling yields no numerical T_c, and the falsifier based on a correlation with independently measured frustration scales is withdrawn. No other statement changes."
 }

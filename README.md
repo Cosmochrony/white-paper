@@ -335,6 +335,8 @@ or potential extensions.
 
 ## Current version
 
+Version 3.34 follows the Superconductivity 1.2 correction in Section 12.11. The nickelate gap-symmetry prediction is restricted to infinite-layer compounds; for the samples examined, its nodeless clause is in tension with some penetration-depth and terahertz observations, which do not discriminate it from d-wave pairing, and this is not a validation. The frustration ratio $r_F$ has no measured value, so the critical-temperature scaling yields no numerical $T_c$, and the falsifier based on a correlation with independently measured frustration scales is withdrawn. No other statement changes.
+
 Version 3.33 corrects two derivations. Appendix D.9 corrects the derivation of the Laplacian eigenvalues of the
 abelian sectors of $Q_8$: their characters on the generators are $\pm 1$, never $0$, and the generator sum is $-2$, not
 zero, so the eigenvalue $8$ follows from $6+2$; the eigenvalues $8$ and $6$ tabulated in Appendix D.10 are unchanged.
